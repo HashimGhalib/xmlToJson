@@ -1,0 +1,316 @@
+<paper><question number="1" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="(1, 4, 5)"
+ optionB="(2, 4, 5)" 
+optionC="(1, 2, 4, 5)" 
+optionD="(2, 3, 4, 5)"
+>
+S = (1, 2, 3, 4, 5, 6), T = (2,4,5,7) and R = (1,4, 5), and (S∩T) ∪ R
+</question><question number="2" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="7/30"
+ optionB="7/24" 
+optionC="9/25" 
+optionD="&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;2&lt;/sub&gt;"
+>
+Simplify: 3/4 + 1&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;4&lt;/sub&gt; x (1&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;2&lt;/sub&gt;-2/3)
+</question><question number="3" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="m > 2"
+ optionB="m > 3" 
+optionC="m>4" 
+optionD="m>6"
+>
+Solve the inequality: 3m + 3 > 9
+</question><question number="4" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="1101001"
+ optionB="1011001" 
+optionC="1001101" 
+optionD="101101"
+>
+Convert 89ten to a number in base two.
+</question><question number="5" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="2&lt;sup&gt;7&lt;/sup&gt;/&lt;sub&gt;9&lt;/sub&gt;%"
+ optionB="2&lt;sup&gt;6&lt;/sup&gt;/&lt;sub&gt;7&lt;/sub&gt;%" 
+optionC="5%" 
+optionD="27&lt;sup&gt;7&lt;/sup&gt;/&lt;sub&gt;9&lt;/sub&gt;%"
+>
+A stick of length 1.75m was measured by a boy as 1.80m. Find the percentage error in his measurement
+</question><question number="6" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="-2"
+ optionB="1" 
+optionC="2" 
+optionD="6"
+>
+The nth term of a sequence is given by (-1)&lt;sup&gt;n-2&lt;/sup&gt; 2&lt;sup&gt;n+1&lt;/sup&gt;. Find the sum of the second and third terms.
+</question><question number="7" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;4&lt;/sub&gt;"
+ optionB="o" 
+optionC="1" 
+optionD="2"
+>
+Simplify: 4&lt;sup&gt;-&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;2&lt;/sub&gt;&lt;/sup&gt; x 16&lt;sup&gt;3/4&lt;/sup&gt;/4&lt;sup&gt;1/2&lt;/sup&gt;
+</question><question number="8" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="1/6"
+ optionB="3/8" 
+optionC="1/2" 
+optionD="3/4"
+>
+Simplify: log√27/log81
+</question><question number="9" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="(2s - t)(s + 2t)"
+ optionB="(2s + t)(s - 2t)" 
+optionC="(S + t)(2s - 1)" 
+optionD="(25 + t)(s -t)"
+>
+Factorize the expression 2s&lt;sup&gt;2&lt;/sup&gt; - 3st - 2t&lt;sup&gt;2&lt;/sup&gt;.
+</question><question number="10" answer="E" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="(-3, 1)"
+ optionB="(-1, -3)" 
+optionC="(3,1)" 
+optionD="(43, 0)"
+>
+Solve the equation x&lt;sup&gt;2&lt;/sup&gt; - 2x - 3 = 0
+</question><question number="11" answer="E" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="r/12"
+ optionB="12/r" 
+optionC="1/6r" 
+optionD="r/6"
+>
+Write as a single fraction  5/6r - 3/4r
+</question><question number="12" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="(2x - 9)(x - 5)"
+ optionB="(2x-15)(x + 3)" 
+optionC="(2x +15)(x - 3)" 
+optionD="(2x -15(x - 3)"
+>
+Factorize 2x&lt;sup&gt;2&lt;/sup&gt; - 21x + 45
+</question><question number="13" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA=".-2,-6"
+ optionB="2,6" 
+optionC="2,-6" 
+optionD="-2,6"
+>
+Solve the simultaneous equations y = 3x; 4y - 5x =14
+</question><question number="14" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="75cm&lt;sup&gt;2&lt;/sup&gt;"
+ optionB="84cm&lt;sup&gt;2&lt;/sup&gt;" 
+optionC="85cm&lt;sup&gt;2&lt;/sup&gt;" 
+optionD="86cm&lt;sup&gt;2&lt;/sup&gt;"
+>
+A sector of a circle of radius 9cm subtends angle 120&lt;sup&gt;o&lt;/sup&gt; at the centre of the circle. Find the area of the sector to the nearest cm&lt;sup&gt;2&lt;/sup&gt; [Take π = 22/7]
+</question><question number="15" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="180 5/7cm&lt;sup&gt;2&lt;/sup&gt;"
+ optionB="240 2/7cm&lt;sup&gt;2&lt;/sup&gt;" 
+optionC="235 5/7cm&lt;sup&gt;2&lt;/sup&gt;" 
+optionD="282 6/7cm&lt;sup&gt;2&lt;/sup&gt;"
+>
+Calculate the total surface area of a cone of height 12cm and base radius 5cm. [Take π = 22/7]
+</question><question number="16" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="49.5cm&lt;sup&gt;3&lt;/sup&gt;"
+ optionB="99cm&lt;sup&gt;3&lt;/sup&gt;" 
+optionC="148.5cm&lt;sup&gt;3&lt;/sup&gt;" 
+optionD="297cm&lt;sup&gt;3&lt;/sup&gt;"
+>
+A cone is 14cm deep and the base radius is 4&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;2&lt;/sub&gt;cm. Calculate the volume of water that is exactly half the volume of the cone.[Take π = 22/7]
+</question><question number="17" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="5cm"
+ optionB="6cm" 
+optionC="10cm" 
+optionD="12cm"
+>
+The area and a diagonal of a rhombus are 60cm and 12cm respectively. Calculate the length of the other diagonal.
+</question><question number="18" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="22cm"
+ optionB="33.5cm" 
+optionC="43cm" 
+optionD="66cm"
+>
+The angle of a sector of a circle radius 10.5cm is 120&lt;sup&gt;o&lt;/sup&gt;. Find the perimeter of the sector [Take π = 22/7]
+</question><question number="19" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="34 sides"
+ optionB="30 sides" 
+optionC="26 sides" 
+optionD="17 sides"
+>
+The sum of an interior angles of a regular polygon is 30 right angles. How many sides has the polygon?
+</question><question number="20" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="11&lt;sup&gt;o&lt;/sup&gt;"
+ optionB="73&lt;sup&gt;o&lt;/sup&gt;" 
+optionC="107&lt;sup&gt;o&lt;/sup&gt;" 
+optionD="138&lt;sup&gt;o&lt;/sup&gt;"
+>
+Two chords PQ and RS of a circle when produced meet at K. If &lt; KPS = 31&lt;sup&gt;o&lt;/sup&gt; and &lt; PKR = 42&lt;sup&gt;o&lt;/sup&gt;, find &lt; KQR
+</question><question number="21" answer="E" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="1.5 x 10&lt;sup&gt;-4&lt;/sup&gt;"
+ optionB="1.5 x 10&lt;sup&gt;-2&lt;/sup&gt;" 
+optionC="1.5 x 10&lt;sup&gt;-3&lt;/sup&gt;" 
+optionD="1.5 x 10&lt;sup&gt;1&lt;/sup&gt;"
+>
+Simplify 2.25/0.015 leaving your answer in standard form
+</question><question number="22" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="-81/8,-729/32"
+ optionB="8/81,72/39" 
+optionC="-27/729,-718/39" 
+optionD="-27/16,-79/81"
+>
+State the fifth and seventh terms of the sequence -2, -3, -4&lt;sup&gt;1&lt;/sup&gt;/&lt;sub&gt;2&lt;/sub&gt; ...........
+</question><question number="23" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="(x:-5&lt;x≤3)"
+ optionB="(x:-5≤x≤3)" 
+optionC="(x:-4&lt;x≤4)" 
+optionD="(X:-5≤x≤3)"
+>
+If x is a rational number, which of the following is represented on the number line?
+</question><question number="24" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="120km"
+ optionB="165km" 
+optionC="195km" 
+optionD="(150 + 45√3)km"
+>
+A plane tiles 90km on a bearing 030° and then flies 150km due east. How far east of the starting point is the plane?
+</question><question number="25" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="40&lt;sup&gt;o&lt;/sup&gt;"
+ optionB="45&lt;sup&gt;o&lt;/sup&gt;" 
+optionC="50&lt;sup&gt;o&lt;/sup&gt;" 
+optionD="90&lt;sup&gt;o&lt;/sup&gt;"
+>
+If sin x = cos 50&lt;sup&gt;o&lt;/sup&gt;, then x equals
+</question><question number="26" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="20km"
+ optionB="24km" 
+optionC="25km" 
+optionD="31km"
+>
+From a point on the edge of the sea, one ship is 24km away on a bearing S 50&lt;sup&gt;o&lt;/sup&gt;E and another ship is 7km away on a bearing S40&lt;sup&gt;o&lt;/sup&gt;W. How far apart are the ships?
+</question><question number="27" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="5/13"
+ optionB="7/13" 
+optionC="12/13" 
+optionD="17/13"
+>
+Given that tan x = 5/12, what is the value of sin x + cos x ?
+</question><question number="28" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="cos 115&lt;sup&gt;o&lt;/sup&gt;"
+ optionB="cos 255&lt;sup&gt;o&lt;/sup&gt;" 
+optionC="cos 285&lt;sup&gt;o&lt;/sup&gt;" 
+optionD="-sin165&lt;sup&gt;o&lt;/sup&gt;"
+>
+Cos 75&lt;sup&gt;o&lt;/sup&gt; has the same value as
+</question><question number="29" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="25/169"
+ optionB="64/169" 
+optionC="105/169" 
+optionD="144/169"
+>
+If sin x = 12/13, where 0&lt;sup&gt;o&lt;/sup&gt;  &lt;  x &lt; 90&lt;sup&gt;o&lt;/sup&gt;, find the value of 1-cos&lt;sup&gt;2&lt;/sup&gt;x
+</question><question number="30" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="20m"
+ optionB="40√3m /3" 
+optionC="20√3m" 
+optionD="40√3m"
+>
+The angle of elevation of the top of a tower from a point on the horizontal ground, 40m away from the foot of the tower is 30&lt;sup&gt;o&lt;/sup&gt;. Find the height of the tower.
+</question><question number="31" answer="E" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="250m"
+ optionB="353m" 
+optionC="354m" 
+optionD="433m"
+>
+At a point 500m from the base of a water tank the angle of elevation of the top of the tank is 45&lt;sup&gt;o&lt;/sup&gt;. Find the height of the tank,
+</question><question number="32" answer="D" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="33"
+ optionB="29.5" 
+optionC="29" 
+optionD="28.5"
+>
+Find the median of the following set of numbers: 28, 29, 39, 38, 33, 37, 26, 20, 15, 25
+</question><question number="33" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="12"
+ optionB="12.5" 
+optionC="13" 
+optionD="13.5"
+>
+Find the median of the set of numbers 12, 15, 13, 14, 12, 12.
+</question><question number="34" answer="E" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="36&lt;sup&gt;o&lt;/sup&gt;"
+ optionB="42&lt;sup&gt;o&lt;/sup&gt;" 
+optionC="45&lt;sup&gt;o&lt;/sup&gt;" 
+optionD="48&lt;sup&gt;o&lt;/sup&gt;"
+>
+The distribution by state of 840 students in the Faculty of Science of a Nigerian University in a certain session is as follows:&lt;br/&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;Bendel&lt;/td&gt; &lt;td&gt;45&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;kwara&lt;/td&gt;&lt;td&gt;410&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ogun&lt;/td&gt; &lt;td&gt;105&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ondo&lt;/td&gt; &lt;td&gt;126&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Oyo&lt;/td&gt; &lt;td&gt;154&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;br/&gt;
+&lt;p&gt;In a pie chart drawn to represent this distribution, the angle subtended by Ondo's &lt;/p&gt;
+</question><question number="35" answer="A" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="2/11"
+ optionB="5/11" 
+optionC="6/11" 
+optionD="9/11"
+>
+What is the probability that an integer selected from the set of integers (20, 21, ...., 30) is a prime number
+</question><question number="36" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="1/6"
+ optionB="1/3" 
+optionC="2/3" 
+optionD="1/2"
+>
+A fair die is rolled once. What is the probability of obtaining a number less than 3?
+</question><question number="37" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="1/6"
+ optionB="1/3" 
+optionC="1/2" 
+optionD="2/3"
+>
+What is the probability of having an even number in a single toss of a fair die?
+</question><question number="38" answer="B" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="5/36"
+ optionB="1/6" 
+optionC="7/36" 
+optionD="5/6"
+>
+What is the probability that the total sum of seven would appear in toss of a fair die?
+</question><question number="39" answer="C" hasPassage=""
+ sectValue=""  sectInstruction=""
+optionA="0.125"
+ optionB="0.150" 
+optionC="0.275" 
+optionD="0.500"
+>
+&lt;p&gt;A die  rolled 200 times. The outcome obtained are shown in the table above.&lt;/p&gt;&lt;br/&gt;
+What is the probability of obtaining a number less than 3 ?
+</question></paper>

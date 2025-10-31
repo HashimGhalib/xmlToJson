@@ -1,0 +1,50 @@
+﻿Equation of the reaction: 2KClO<sub>3</sub> → 2KCl + 3O<sub>2</sub>; The reaction above is one of the ways oxygen can be produced in the laboratory; It involves the thermal decomposition of KCl<sub>3</sub> to release all its oxygen when heated above its melting point 368°C. In the presence of magnesium (IV) oxide, when acts as a catalyst.
+Potassium atom loses one electron to form potassium ion: K - e- → K+, K - K+ + e-; Potassium atoms has 19 electrons; its ion has 18 electrons.
+Given: The volume of the solution = 20cm³ = 0.02dm³; The solubility of the salt = 45gdm⁻³; The mass that will crystalize out = ? Solubility (in gdm⁻³ ) = mass/volume of solution. S = m/v; SV = m; 0.02 x 45 = 0.90g
+Graphite is an electronic conductor. That is, it conducts electricity using free mobile electrons.
+Given: The current, I = 1.8A; Time, T = 90minutes = 5400s; Equation of the reaction: Ag+ + e- → Ag(s); 1F → 108g; That is, 1 Farad of electricity produces 108g of silver. Recall that Q = It, Q = 1.8 x 5400 = 9720C, 1Farad = 96500C, 96500C produces 108g 9720C will produce xg: 96500/9720 = 108/x; x = 10.878 = 10.88g
+Boric acid can be use as a mild antiseptic. It is a white crystalline acid, B(OH)<sub>3</sub> obtained from its salts and used especially as a weak antiseptic retardant.
+Given: HNO<sub>2</sub>: This is a compound; conventionally the oxidation number of any compound is zero(0); The oxidation number of HNO<sub>2</sub>, (0) IS EQUAL TO SUM OF THE OXIDATION NUMBERS OF THE CONSTITUENT ELEMENT, 0 = hON + O<sub>2</sub>(ON) + NON, O = = +1 + 2(-2) + X, X = 3
+An increase in concentration usually cause a corresponding increase in the frequency of collision of reactants. Hence, an increase in reaction rate.
+Potassium usaully burns with lilac flame. This colour is used as an indication for the presence of potassium ion during flame test.
+F<sub>2</sub> > Cl<sub>2</sub> Br<sub>2</sub> > I<sub>2</sub> (Decreasing order of activity).
+Carbon in steel helps to increase its brittleness and hardness.
+When sodium is heated in air, it burns with a golden yellow flame to form sodium peroxide in excess supply of air or oxygen. 2Na + O<sub>2</sub> excess → Na<sub>2</sub>O<sub>2</sub>(s)
+Since the solution is concentrated, H+ is discharged at the cathode.
+Ammonia, NH<sub>3</sub> is re-used in the solvary process.
+This is a test of for the presence of water. The presence of water in cobalt (II) chloride will change it from blue to pink.
+If ethanol is in excess and the temperature is low, (below 170°C), it will react with the acid, H2SO<sub>4</sub> + C<sub>2</sub>H<sub>5</sub>OH → C<sub>2</sub>H<sub>5</sub>OC<sub>2</sub>H<sub>5</sub> Ethoxy ethane + H2SO<sub>4</sub>.
+Decantation is the suitable method to seperate an insoluble solid from a liquid. It involves tilting the container in which the mixture is placed so as to clear liquid component out of the mixture leaving behind the insoluble solid component.
+Insoluble salts can be prepared using two methods:<br/> 1 By double decomposition.<br/>2 Combination of constituent elements
+The cohesive forces between gas molecules are negligibel; i.e the molecules are independent of each other.
+Crystallization is employed in the sugar industry as it is applied in the production of sugar.
+The maximum number of electrons that a shell can accomodate is given by: No of electrons = 2(n)^2; Where n is the position of the shell from nuclei<br/>For K = Me = 2(1)2 = 2<br/>L = Me = 2(2)2 = 8<br/>M = Me = 2(3)2 = 18<br/>N = Me = 2(4)2 = 32<br/>O = Me = 2(5)2 = 50<br/>P = Me = 2(6)2 = 72<br/>Q = Me = 2(7)2 = 98<br/>
+Ammonia gas is an alkaline gas; it can be dried with drying agent that is also alkaline as this will not lead to any reaction. H<sub>2</sub>SO<sub>4</sub>, p<sub>4</sub>O<sub>10</sub> and CaCl<sub>2</sub> are all acidic and will give reactions.
+1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>1</sup> has 13 electrons that is aluminium (a metal)<br/>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>2</sup> has 14 electrons that is silicon; (a metalloid)<br/>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>3</sup> has 15 electrons that is phosphorous (a non-metal)<br/>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>4</sup> has 16 electrons that is oxygen (a non-metal)
+Given: The mass of CaCO<sub>3</sub> = 30g; The molar mass of CaCO<sub>3</sub> = 100gmol⁻¹; recall that: Number of mole = mass/molar mass = 30/100 = 0.3mol.
+The set-up is the laboratory preparation of methane<br/>CH<sub>3</sub>COONa Sodium ethanoate + NaOH Sodalime → Na<sub>2</sub>C<sub>3</sub> + CH<sub>4</sub>
+Argon is used in gas-filled electric bulb because it prolongs the life of the filament by preventing the oxidation of the filament through providing an inert atmosphere.
+The unsaturation of propene makes it to react with chlorine.
+<img align="middle" src="file:///C:/MSCBTTest/resources/chemistry/2001/question1.jpg"><br/>The functional group (-CHO) makes the compound an alkanal. The longest continous carbon chain is 5, hence the root name is pentanal. It has two attachments, methyl, CH<sub>3</sub> on the second carbon and hydroxyl on the fourth carbon. The compound above is 4-hydroxyl-2-methyl pentanal. *Note that hydroxyl comes before methyl since 'H' comes before 'M' in the alphabet.
+Given: The RAM of the compound = 136, % compositions of constituents: C = 52%; H=13.3%; O = 34.7%, The empirical formula = C<sub>2</sub>H<sub>6</sub>O <br/>Recall that: (Empirical formula RAM)n = Molecular formula RAM ......(1)<br/>(Empirical formula)n = Molecular formula ...... (2) RAM(C<sub>2</sub>H<sub>6</sub>O)n = 136<br/>(24+6+16)n = 136; 46n = 136; n = 2.9 = 3<br/>From (2) (C<sub>2</sub>H<sub>6</sub>O)n = Molecular formula<br/>(C<sub>2</sub>H<sub>6</sub>O) = C<sub>6</sub>H<sub>18</sub>O<sub>3</sub> → Molecular formula.
+Benzene and alkanes are the hydrocarbons that undergo substitution reaction. C<sub>10</sub>H<sub>22</sub> is decane an alkane; so it will undergo substitution reaction.
+Equation of the reaction; 2SO<sub>2</sub> + O<sub>2</sub> → 2S<sub>3</sub>; Given: ∆Hf(SO<sub>2</sub>) = -297KJmol⁻¹ ∆Hf (O<sub>2</sub>) = 0 ∆Hf (S<sub>3</sub>) = -395KJmol⁻¹; Recall that:<br/>∆Hreaction = Ʃ∆Hproduct - Ʃ∆HReactants<br/>∆H = 2(-395) - (2(-297)) = -790 + 594 = -196KJmol⁻¹.
+In a homologous series, the higher the molar mass, the higher the boiling point. In a family like alkane the higher the molar mass, the higher the boiling point, In the options, we have members of the alkane family. Octane has the highest molar mass.
+Given two elements, X and Y, X has elements that is, Lithium (a metal), Y has 17 electrons that is, chlorine (a none metal), the bond between a metal and a non-metal is electrovalent (ionic).
+Butane is C<sub>4</sub>H<sub>10</sub> is used as LNG(Liquid Natural Gas) for domestic cooking.
+Given: the equation of the reaction: ²³₁₁Na + y → ²⁴₁₁Na; y → ²⁴₁₁Na - ²³₁₁Na, balance up the mass atomic number. 11 - 11 = 0; <sup>x</sup><sub>y</sub>Y where x and y are the mass number and the atomic number of y respectively,x = 1 and y = 0. Y is a neutron; Neutron, 10n has an atomic number of 0 and a mass number of 1.
+The enthalpy of the reaction is positive, i.e, an endothermic reaction. This means that the bond breaking requires absorbtion of heat and bond formation requires the release of heat.
+Catalytic cracking is widely used than cracking because it involves low temperature and higher grade petrol is obtained.
+Sodium hydroxide, NaOH is not kept in zinc containers because zinc readily dissolves in it.
+Impurities cause the elevation of the boiling point of a hither to pure liquid substance.
+An hygroscope substance absorbs moisure from the atmosphere without dissolving in it.
+None of the options is exactly correct. We just may settle for 1<br/> 2. Sucrose has a molecula formula C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> : The carbon to hydrogen ratio is 12:22 = 6:11; 
+The enthalpy change does not affect the value of the equilibrium constant.<br/>The only factor that affects the value of the equilibrium constant is temperature<br/>A decrease in temperature will lead to a corresponding decrease in the value of equilibrium constant<br/>The reduction in temperature will lead to a corresponding decrease in the value of equilibrium constant
+Petrol distills over between 40°C to 200°C.
+Electrovalent compounds have low volatility, that is, they have high boiling points and melting points.
+Equation of the reaction: Cs + 2ZnO → CO<sub>2</sub>(g) + 2Zn(s);Zinc is reduced in the reaction above. Reduction can be defined as the reduction in oxidation number At the reactant, the oxidation number of zinc is +2, in the product side, the oxidation number of zinc is zero
+In the electrolysis of NaOH, the concentrations of Na+ and OH- increase as water is removed making electrolyte more alkaline.
+Butene and butyne are distinguished from eachother through use of silver trioxonitrate (V).
+Mg(OH)N<sub>3</sub> -Salts with the structure X+(OH)M- are called basic salt; because of the presence of hydroxyl ion (OH⁻¹).
+The pollution of a river by organic waste is harmful to acquatic organisms because of the reduction in the amount of dissolved oxygen.
+Given: The mass of potassium trioxonitrate (V), KN<sub>3</sub> = 10.1g; The mass of water = 50g = 50cm³ of water, since the density of water is 1 gcm⁻³ ; 50cm³ = 0.05dm³<br/>Let the volume of water be the volume of solution = 0.05dm³<br/>Molar mass of KN<sub>3</sub> = 39 + 14 + 48 = 101gmol⁻¹; Number of mole = mass/molar mass = 10.1/101 = 0.1mol; Recall that: Solubility (in moldm⁻³ ) = Number of mole/volume of solution -3.

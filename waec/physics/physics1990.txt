@@ -1,0 +1,46 @@
+No solution available yet
+F = ma = 2.5 x 10<sup>-6</sup> x 4 x 10<sup>7</sup> = 100N
+No solution available yet
+E = M.A/V.R ; 50/100 = M.A/2<br/>M.A = 1; L/E = 1<br/>E = L = 120N
+Reading = mg + ma = m(g + a) = 55(10 + 2)<br/>= 660N = 66kg
+T = t/n =  60/50 = 1.2s where n is the no. of oscillation.
+No solution available yet
+No solution available yet
+No solution available yet
+V<sub>1</sub>/T<sub>1</sub> =  V<sub>2</sub>/T<sub>2</sub><br/>1.0/(273 + 27) =  120/T<sub>2</sub><br/>T<sub>2</sub> = 360K = 87 °C
+No solution available yet
+No solution available yet
+Q = mc∆θ = 0.050 x 460 x (85 - 25) = 1.38x10<sup>3</sup>J
+No solution available yet
+No solution available yet
+No solution available yet
+<div class="eq-c">Distance x = vt/2 = 1650 x 0.15/2 = 123.75m
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+1/U + 1/V = 1/f<br/>f = r/2 = 10cm; 1/15 + 1/v = 1/10<br/>v = 30 = m = v/u = 2
+No solution available yet
+No solution available yet
+No solution available yet
+<div class="eq-c">F = Gm<sub>1</sub>m<sub>2</sub>/r<sup>2</sup> =  7 x 10<sup>-11</sup> x 10<sup>6</sup> x 10<sup>3</sup>/1m = 7 x 10<sup>-2</sup>
+No solution available yet
+No solution available yet
+F = qE; E = F/q = 40/(1.0 x 10<sup>-5</sup>) = 4.0 x 10<sup>6</sup>
+R = V<sup>2</sup>/P = 240<sup>2</sup>/40 = 1440Ω
+No solution available yet
+<div class="eq-c">I = E/R + r =  1.5/2.5 + 0.5 + 7 = 0.15
+No solution available yet
+Ivt = mc∆θ<br/><div class="eq-c">t = mc∆θ/Iv =  3x 4200 x (88 - 28)/6 x 200
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+1 →  1/2 →  1/4 →  1/8 →  1/16
+Work function = Total energy - kinetic Energy <br/>= 6.88 - 1.50 = 5.38 ev
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet

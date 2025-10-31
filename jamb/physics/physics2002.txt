@@ -1,0 +1,50 @@
+<p>F = 0.2N &ndash; 0.1N = 0.1N<br /> e = 0.1 &ndash; 0.05<br /> = 0.05m<br /> Energy stirred(E) = &frac12;  Fe<br /> = &frac12; &times; 0.1 &times; 0.05<br /> = 2.5 &times; 10<sup>-3</sup> J</p>
+<p>upthrust in oil = 0.25 &ndash; 0.17 = 0.05N<br /> upthrust in water = 0.25 &ndash; 0.15 = 0.1N<br /> &there4; <sup>upthrust in Oil</sup>/<sub>upthrust in water</sub><br /> =  <sup>0.08</sup>/<sub>0.1</sub> &times; <sup>100</sup>/<sub>100</sub><br /> = <sup>8</sup>/<sub>10</sub><br /> =  <sup>4</sup>/<sub>5</sub></p>
+<p>V.R = <sup>2&pi;R</sup>/<sub>2&pi;r</sub> = <sup>0.4cm</sup>/<sub>0.1cm</sub> = 4<br /> M.A = <sup>L</sup>/<sub>E</sub> = <sup>50N</sup>/<sub>250N</sub> = 2<br /> n = <sup>M.A</sup>/<sub>V.R</sub> &times; 100<br /> = <sup>2</sup>/<sub>4</sub> &times; 100<br /> = 50%</p>
+no explanation.
+<p>P = pgh<br /> h = P/ph<br /> h = 1.65 &times; 10<sup>4</sup>/1.1 &times;10<sup>3</sup> &times; 10<br /> = 1.5m</p>
+<p>R-W = ma<br /> R = W + ma<br /> R = mg + ma<br /> = 80 + <sup>80</sup>/<sub>10</sub> (5)<br /> = 120N</p>
+<p>F<sub>1</sub> = FM<sub>1</sub>.M<sub>2</sub>/r<sub>1</sub><sup>2</sup>&hellip;&hellip;&hellip;&hellip;&hellip;. (I)<br /> when the distance is&nbsp; tripled<br /> r<sub>2</sub> = 3r<sub>1</sub><br /> &there4; F<sub>2</sub> = GM<sub>1</sub> .M<sub>2</sub>/r<sub>2</sub><sup>2</sup><br /> = GM<sub>1</sub>.M<sub>2</sub>/(3r<sub>1</sub>)<sup>2</sup><br /> &there4; <sup>F2</sup>/<sub>F1</sub> = GM<sub>1</sub>.M<sub>2</sub>/9r<sup>2</sup> &times; r<sub>1</sub><sup>2</sup>/GM<sub>1</sub>. M<sub>2</sub><br /> = <sup>1</sup>/<sub>9</sub> or F<sub>2</sub> = <sup>1</sup>/<sub>9</sub> F<sub>1</sub></p>
+no explanation.
+no explanation.
+<p>30 oscillations in 6 secs<br /> &rarr; <sup>30</sup>/<sub>6</sub> oscillation in <sup>6</sup>/<sub>6</sub> sec<br /> i.e 5 oscillation&nbsp; in 1 sec<br />  &there4; f =&nbsp; 5Hz (no of oscillation in 1s)<br /> w = 2&pi;f<br /> =&nbsp; 2&pi;(5)<br /> = 10&pi; rad 5<sup>1</sup></p>
+<p>u&nbsp; up thrust<br /> v = viscous force<br /> w = weight<br /> At terminal velocity a = 0<br /> &rarr; w = v + u <br />i.e weight = retard + force (v and u</p>
+<p>W.D = Area under the curve =Area&nbsp; of Triangle<br /> = &frac12; f. x (J)</p>
+<p>n = <sup>r.d</sup>/<sub>a.d</sub> = <sup>thickness</sup>/<sub>x</sub><br /> 1.5 = <sup>9</sup>/<sub>x</sub><br /> x = <sup>9</sup>/<sub>1.5</sub><br /> = 6cm<br /> Displacement (y) = thickness &ndash;x<br /> = 9cm - 6cm<br /> = 3cm&nbsp;</p>
+The radiator loses its heat to the water inside it.
+no explanation.
+<p>The distance between two successive nodes is &micro;<sub>2</sub>.</p>
+The only position of an object from a concave mirror to produce an erect image is at a distance less than the focal length.
+Waves transfer energy from one point to another.
+Cylinder lens helps to view a focus light rays.
+From Newtons law of cooling.
+<p>At fundamental frequency:<br /> f<sub>o</sub> = <sup>v</sup>/<sub>21</sub><br /> v = f<sub>o</sub> &times; 21<br /> = 220 &times; 2 &times; 0.6<br /> = 264 ms<sup>-1</sup></p>
+<p>R = 40cm, f = <sup>r</sup>/<sub>2</sub> = 20cm<br /> M = <sup>v</sup>/<sub>u</sub> = 2<br /> &rarr; v = 2u<br /> <sup>1</sup>/<sub>f</sub> = <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>v</sub><br /> <sup>1</sup>/<sub>20</sub> = <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>2u</sub><br /> u = 20 &times; <sup>3</sup>/<sub>2</sub><br /> = 30cm</p>
+Water wets glass and its colourless.
+A light ray is only refracted when its is incident at an angle to the normal
+Blowing the air away decreases its vapour pressure.
+Reverberation is multiple echoes. A phenomenon by which sound waves are reflected several times.
+<p>PV = nRT<br /> P = <sup>nRT</sup>/<sub>V</sub><br /> = 3 &times; 8.3 &times; (27 + 273) &divide; 10<sup>-3</sup><br /> = 7.47 &times;10<sup>6</sup> Nm<sup>-2</sup></p>
+Only transverse waves can be polarized.
+Dispersion is when a light of different wavelength is separated into different colours by refraction.
+<p>n = Sin (<sup>A + Dm</sup>/<sub>2</sub>) &divide; Sin <sup>A</sup>/<sub>2</sub><br /> Dm = 30<sup>o</sup>, A = 60<sup>o</sup><br /> n = Sin (<sup>60 + 30</sup>/<sub>2</sub>) &divide; Sin <sup>60</sup>/<sub>2</sub><br /> = <sup>Sin 45</sup>/<sub>Sin 30</sub><br /> = <sup>&radic;2/2</sup>/&frac12;<br /> = &radic;2</p>
+<p>V<sub>2&Omega;</sub> = 2(2) = 4v<br /> V<sub>1.5&Omega;</sub> = 2(1.5) = 3v<br /> V<sub>3||x</sub> = 12&radic;(4v + 3v) = 5v<br /> I<sub>3&Omega; </sub>= <sup>V</sup>/<sub>R</sub> = <sup>5</sup>/<sub>3</sub>A<br /> I<sub>x</sub> = 2 - <sup>5</sup>/<sub>3</sub> = <sup>1</sup>/<sub>3</sub><br /> I<sub>x</sub> = <sup>V</sup>/<sub>R</sub> = <sup>5</sup>/<sub>X</sub><br /> &there4; <sup>5</sup>/<sub>x</sub> = <sup>1</sup>/<sub>3</sub><br /> &rarr; x = 15&Omega;</p>
+<p>E = &frac12; QV, V = <sup>Q</sup>/<sub>C</sub><br /> E = &frac12; &times; Q &times; <sup>Q</sup>/<sub>C</sub><br /> E = <sup>Q2</sup>/<sub>2C</sub><br /> E = (100 &times; 10<sup>-6</sup>)<sup>2</sup> &divide; 2 &times; 10 &times;10<sup>-6</sup><br /> = 5 &times; 10<sup>-4</sup>J</p>
+<p>Current through the fuse(I<sub>f</sub>) = <sup>P</sup>/<sub>V</sub><br /> I<sub>f</sub> = <sup>1000</sup>/<sub>250</sub> = 4A<br /> A fuse as a protective device is rated at a current that exceeds the Circuit current i.e 5A</p>
+The Iris is a thin circular structure of the eye which controls the diameter and size of the pupil.
+<p>P = 1000W, v = 230v<br /> P = v<sup>2</sup>/<sub>R</sub><br /> R = v<sup>2</sup>/<sub>P</sub><br /> R = 230<sup>2</sup>/<sub>1000</sub><br /> = 52.9 &Omega;</p>
+Lines of Force enters a positive charge but leaves a negative charge.
+Infrared is detected by a thermocouple; a device for detecting radiation (heat).
+<p>I = <sup>V</sup>/<sub>R</sub> = <sup>E</sup>/<sub>R+r</sub> , V = 0.6E<br /> R = 3&Omega;<br /> <sup>0.6E</sup>/<sub>3</sub> = <sup>E</sup>/<sub>3+r</sub><br /> 5 = 3+r<br /> r = 2&Omega;</p>
+no explanation.
+no explanation.
+A p-type semi-conductor is produced by introducing trivalent impurities atoms e.g aluminium, boron, indium, gathium
+<p>E = &lambda;f<br /> = 6.63 &times; 10<sup>-34</sup> &times; 3 &times; 10<sup>5</sup><br /> = 19.9 &times; 10<sup>5-34</sup><br /> = 20 &times; 10<sup>-29</sup><br /> = 2 &times; 10<sup>-28</sup> J</p>
+<p>100% &rarr; 50% &rarr; 25% &rarr; 12.5% &rarr; 6.25% &rarr; 3.125%<br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp; &nbsp;</p>
+<p>High voltage, but low current<br /> Heat lost = I<sup>2</sup>R</p>
+Nuclear fission occurs when the nucleus of a heavy nuclide by neutrons.
+Ability to control the flow of current
+Change in pressure of the carbon granules causes a change in resistance.
+<p>X<sub>c</sub> =<sup>1</sup>/<sub>Wc</sub>, w = 2&pi;f<br /> f = <sup>1</sup>/<sub>Xc.2&pi;.c</sub><br /> f = 1 &times; 106 &divide; 25 &times; 2&pi; &times; 2.5<br /> f = <sup>8000</sup>/<sub>&pi;</sub> Hz</p>
+<p>m= ZIt<br /> Z is constant for a given substance<br /> Z = m/It<br /> &there4; <sup>2</sup>/<sub>0.5 &times; 3</sub> = <sup>x</sup>/<sub>1.5 &times; 1</sub><br /> &there4; x = <sup>2 &times; 1.5</sup>/<sub>0.5 &times; 3</sub><br /> x = 2g</p>
+The sensitivity of a moving coil galvanometer is made high by using a strong magnetic field

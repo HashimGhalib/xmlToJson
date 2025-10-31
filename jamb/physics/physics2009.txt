@@ -1,0 +1,50 @@
+<p>F = GM1M2/r2<br /> G = Fr2/M1M2<br /> In units<br /> G = (Kgms<sup>-2</sup>)*m<sup>2</sup> / Kg.Kg<br /> G = kg<sup>1-1</sup>m1+2.s<sup>-2</sup><br /> G = Kg<sup>-1</sup>.m3.s<sup>-2</sup><br /> M<sup>-1</sup>L<sup>3</sup>T<sup>-2</sup><br /> &rarr; x = -1, y = 3, z = -2</p>
+For measurement of lengths. Hint requires greater accuracy a micrometer screw gauge is used
+<p>|R| = 1002 + 602&nbsp;&nbsp; =&nbsp; 117km<br /> &alpha; = tom-1(60/100)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 31&deg;<br /> R = 117km, N31&deg;W</p>
+<p>a = <sup>&Delta;v</sup>/<sub>&Delta;t</sub>&nbsp;&nbsp;&nbsp; = <sup>v2-v1</sup>/<sub>t2-t1</sub><br /> a = 3-15/20-10&nbsp;&nbsp; = 20/10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 2m/s<sup>2</sup></p>
+<p>U = 0, a=4ms-2<br /> In the fifth second let d distance be s<br /> s5 = distance at t = 5s<br /> s4 = distance at t = 4s<br /> s = s5-s4<br /> = &frac12; at52 &ndash; <sup>1</sup>/<sub>2</sub>at42<br /> = <sup>1</sup>/<sub>2</sub>a(t52 &ndash; t42)<br /> s=<sup>1</sup>/<sub>2</sub> *4(25-16)<br /> =2(9) = 18m</p>
+no explanation.
+<p>M<sub>1</sub>.U<sub>1</sub>+M<sub>2</sub>U<sub>2</sub> = (M<sub>1</sub>+M<sub>2</sub>)V<br /> U<sup>2</sup>=0 (at rest)<br /> 12(4.2)+(18*0) = (12+18)v<br /> V = 50.4/30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =1.7m/s</p>
+no explanation.
+I and IV are circular motions not S.H.Ms
+<p>p=<sup>mgh</sup>/<sub>t</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 750*10*90/(1*60)<br /> = 11.25 *W</p>
+<p>F = R = mg<br /> = F/mg&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 500/(80)(10)<br /> = 0.625&nbsp;&nbsp;</p>
+<p>V.R = 1/sin &theta;<br /> = 1/sin 30<br /> =1/(1/2)<br /> = 2</p>
+<p>w-u-v = ma<br /> at terminal velocity, a = 0<br /> w = u + v<br /> as 10 net force acts on the object, the velocity will be uniform constant</p>
+Use p = fgh as due
+no explanation.
+<p>e=1.2cm = (12/100)m<br /> w.d = &frac12; fe<br /> =1/2 * 10 *(1.2/100)<br /> =0.06J&nbsp;&nbsp; =6*10<sup>-2</sup>J</p>
+<p>up thrust in water = Pw * (0.5v)*g<br /> up thrust in glycemer = Pg *(0.4v)*g<br /> up thrust = weight of fluid displaced for the same object used;<br /> Pw (0.5v).g = Pg (0.4v).g<br /> Pg = (1000*0.5)/0.4<br /> = 1250kgm<sup>-3</sup></p>
+The optical pyrometer changes colour over a temperature range of change
+<p>The maximum density of water is 1gcm-3 at 4&deg;C<br /> for f = m/v &rarr; f&alpha;<sup>1</sup>/<sub>v</sub><br /> if p is max<sub>1</sub> then v is Mm</p>
+<p>PV = NRT (Real Gas Equation)<br /> P = NRT/V<br /> = (2*8.313* (27+273))/10<sup>-2</sup><br /> P = 4.99*105Nm<sup>-2</sup></p>
+<p>Heat from heater(Hs) = P*T&nbsp; = 1000 * 300<br /> Heat Gain (Hg) = mc&Delta;&theta;&nbsp; = m * 4200 * 70<br /> 1000 * 300 = m*4200 * 70<br /> m = 1.02kg</p>
+A liquid boils when its s.v.p is equal to the external atmosphere pressure
+<p>Q = mL1&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Q = p*t<br /> pf = mL<br /> t= mL/p<br /> = 2*2.3*10<sup>6</sup>/1080<br /> =4.6*10<sup>3</sup>s</p>
+When the adhesion of a liquid to glass is greater than its its cohesion the liquid wets glass and vice versa
+No material medium is involved
+This is the ability of a wave to maneuver a fairly large aperture
+no explanation.
+<p>Sounds travel faster in solid and slowest in gases<br /> i.e&nbsp; Vs &alpha; p(medium)</p>
+It is the quality of a sound that distinguishes it from another sound of same note even with the same pitch and loudness
+No explanantion
+The moon is a non-luminous object. Its light is actually a reflected light ray from the sun
+<p>u = 5cm, f =&nbsp;10cm<br /> <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>f</sub><br /> <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>10</sub> &ndash; <sup>1</sup>/<sub>5</sub><br /> v = -10<br /> The (-ve) implies it is a virtual image. Concave Mirror only produce a virtual image at the back of the mirror&nbsp;</p>
+<p>f = -12cm, v=-6cm (convex mirrors have virtual principal focus and produce virtual images)<br /> <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>f</sub><br /> <sup>1</sup>/<sub>u</sub> &ndash; <sup>1</sup>/<sub>6</sub> = <sup>1</sup>/<sub>-12</sub><br /> <sup>1</sup>/<sub>u</sub> = <sup>1</sup>/<sub>6 &ndash;</sub><sup>1</sup>/<sub>12</sub><br /> u = 12cm</p>
+<p>ang = 1/sin c<br /> sin c = 1/ang<br /> c = sin<sup>-1</sup> (1/1.51)<br /> c = 41.47&deg;</p>
+<p>any = Va/Vy<br /> anu = Va/Vx<br /> for anx &gt; any<br /> &rarr; Va/Vx &gt; Va/Vy<br /> Vx &lt; Vy</p>
+<p>u = 10cm, f1 = 5cm<br /> <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>f</sub><br /> <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>10</sub> -<sup>1</sup>/<sub>50</sub><br /> v = <sup>12.5</sup>/<sub>100</sub><br /> = <sup>0</sup>/<sub>125</sub>m</p>
+The ability of the eye to focus objects on the retina whether far or near
+Primary colours are Red blue and green
+Opposite changes attract the leaf closes up
+<p>r approx. 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Rext = 3116&nbsp; = 3*6/3+6 = 2n<br /> I = 4A<br /> E = I (R+r), R = Rext<br /> E = 4(2+0)<br /> E= 8v</p>
+<p>E = Power * Time<br /> = 60 * 1 * 60 *60<br /> = 2.16 * 10<sup>5</sup>J</p>
+<p>E.m.f = BAN &phi;<br /> = ((1- 0.4)/5) * (20/100 * 20/100) * 500<br /> = 0.6/5 * 20<br /> = 2.40v</p>
+no explanation.
+<p>For a.c circuits<br /> V = 802 + (110 -40)2<br /> V = 106.3v</p>
+x-rays (soft) are used in treatment of turn power
+<p>T = 0.693/&lambda;<br /> T = 0.693/0.231&nbsp;<br /> =35</p>
+<p>Decay constant = <sup>0.693</sup>/<sub>20</sub> s-1<br /> In the first second no of disintegrations is<br /> <sup>0.693</sup>/<sub>20</sub> * 1020<br /> = 3.465*10<sup>18 </sup>&nbsp;atom</p>
+Thermal (Heat) Emission (leave)
+Metals conduct electricity using their mobile valence electrons electrolytes use ions
+<p>Pentavalent &rarr; n-type semiconductor<br /> trivalent &rarr; p-type semiconductor</p>

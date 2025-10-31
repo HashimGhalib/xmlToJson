@@ -1,0 +1,50 @@
+No explanation yet
+Area of A = &frac12; U &times; 5 = Distance travelled
+F = Ke ;<sup>F</sup>/<sub>e</sub> =K &there4; F<sub>1</sub> &divide; e<sub>1</sub> = F<sub>2</sub> &divide; e<sub>1</sub>; <sup>0.6</sup>/<sub>6</sub> = F<sub>2</sub> &divide; 10 &there4; f<sub>2</sub> = 0.6 &times; 10 &divide; = <sup>6</sup>/<sub>6</sub> = 1.0 N
+No explanation yet
+No explanation yet
+No explanation yet
+OY = 100 Cos6O = 50N sultant along OY = 80 - 50= 30N
+No explanation yet
+Upthurst equals weight of liquid displaced
+T = 2U Sin &theta; &divide; g = 2 &times; 50 Sin &theta; ; 5 = 10 Sin &theta; sin &theta; = &frac12; ; &theta = 30 &deg;
+M<sup>1</sup>U+O (M<sub>1</sub>+M<sub>2</sub>)V ; V M<sub>1</sub>U &divide; M<sub>1</sub>+M<sub>2</sub>
+No explanation yet
+X &ndash;10 =K(18 &ndash;10) ; X &ndash; 10=K8...(1)<br/><br/>45 &ndash; 10 = K100 ; 45 =K100.. (2)<br/>(i) &divide; (ii); x &ndash; 10 &divide 45 = <sup>K8</sup>/<sub>K100</sub> &times; x &ndash; 10 &divide; 45 = <sup>8</sup>/<sub>100</sub> x &ndash; 10 = <sup>8</sup>/<sub>100</sub>45 ; x &ndash; 10 = <sup>18</sup>/<sub>5</sub> x =3.6 + 10 ; x =13.6
+No explanation yet
+No explanation yet
+3 &times; 2.0 &times; 10<sup>-5</sup> = &delta; V &divide;1000 &times; 30 ; &delta; V =3 &times; 2.0 &times;10<sup>-5</sup> &times; l000 &times; 30 = 6.0 &times; 10<sup>-5</sup> &times; 30000 = 180000 &times; 10<sup>-5</sup> = 1.8 &times; 10<sup>5</sup> &times; 10<sup>-5</sup> = 1.8cm
+No explanation yet
+V<sub>1</sub>P<sub>1</sub> =V<sub>2</sub>P<sub>2</sub> 4 &times; 30 = V<sup>2</sup> &times; 10 ;V<sup>2</sup> = 4 &times; 30 &divide; 10 = 12cm<sup>3</sup>
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+No explanation yet
+SinC = <sup>1</sup>/<sub>1.33</sub> ; SinC = 0.7519 ; C = Sin<sup>-1</sup>0.7519 &there4;C = 48.8 &deg;
+<sup>1</sup>/<sub>u</sub> &ndash; <sup>1</sup>/<sub>20</sub> = <sup>1</sup>/<sub>5</sub> ; <sup>1</sup>/<sub>u</sub> =<sup>1</sup>/<sub>5</sub> + <sup>1</sup>/<sub>20</sub> ; <sup>1</sup>/<sub>u</sub> = 4 + 1 &divide; 20 ; <sup>1</sup>/<sub>u</sub> = <sup>5</sup>/<sub>20</sub> <sup>1</sup>/<sub>u</sub> = <sup>5</sup>/<sub>20</sub>20
+No explanation yet
+No explanation yet
+<sup>5T</sup>/<sub>2</sub> = 2.5 &times; 10<sup>-3</sup>; T = 5 x 10<sup>-3</sup> &divide; 5 ; T = 10<sup>-3</sup> F = <sup>1</sub>/<sub>1</sub> = <sup>1</sup>/<sub>10</sub>
+No explanation yet
+NA = <sup>1</sup>/<sub>4</sub> &lambda; = <sup>1</sup>/<sub>4</sub> &times; 36 = 9.0cm
+<sup>2x</sup><sub>4</sub> = 330 &therer4; x =330 &times; 4 &divide; =660m
+No explanation yet
+No explanation yet
+<sup>V</sup>/<sub>d</sub> = <sup>4.2</sup>/<sub>0.3</sub> = <sup>42</sup>/<sub>3</sub> = 14 V<sub>m-1</sub>
+No explanation yet
+&frac12; CV<sup>2</sup> ; 40 = &frac12; &times; 5 &times; 10<sup>-6</sup>V<sup>2</sup> ; V<sup>2</sup> = 80 &times; 10<sup>6</sup> &divide; 5 V<sup>2</sup>=16 &times; 10<sup>6</sup> ; V= 4 &times; 10<sup>3</sup> =4000V
+<sup>1</sup>/<sub>1.5</sub> = &frac12; + <sup>1</sup>/<sub>3C</sub> ; <sup>1</sup>/<sub>3C</sub> =<sup>1</sup>/<sub>1.5</sub> &ndash; <sup>1</sup>/<sub>2</sub>; <sup>1</sup>/<sub>3C</sub> = 2 &ndash; 1.5 &divide; 1.5 &times; 2 ; <sup>1</sup>/<sub>3C</sub> = <sup>0.5</sup>/<sub>3</sub> <sup>1</sup>/<sub>C</sub> = 0.5 ; C =2 &mu; F
+250 &times; 4 = 1000W = 1KW ; for 5hrs = 1 &times; 5KWh But 1KWh costs 10K &there4; 5KWh will cost 10 &times; 5 = 50K
+M = Zlt ; l =Z.l.3 &there4; Z = <sup>1</sup>/<sub>3</sub> &there4; M= <sup>1</sup>/<sub>3</sub> &times; 3 &times; 10
+V = &radic; 2Rg = &radic; 2Rg ; V= &radic; 2 &times; 6.4 &times; 10<sup>6</sup> &times; 10 = &radic; 20 &times; 6.4 &times; 10<sup>6</sup> = &radic; 128 &times; 10<sup>3</sup> = 11.3 &times; 10<sup>3</sup> = 1.13 &times; 10<sup>4</sup>m/s
+F=Ma ; 9 =4a ; a= <sup>9</sup>/<sub>4</sub> ; V<sup>2</sup> =U<sup>2</sup> + 2aS ; <br/><br/>V<sup>2</sup> = 2aS = 2 &times; <sup>9</sup>/<sub>4</sub> &times; 8 = 4 &times; 9 =36 <br/>&there4; V =&radic; 36 &there4; 6m/s
+No explanation yet
+Power Input = I<sub>1</sub> V<sub>1</sub> = 0.120 &times; 240 = 28.8w<br/><br/>Power Output = I<sub>2</sub> V<sub>2</sub> =24w &there4; Efficiency = <sup>24</sup>/<sub>28.8 &times; 100& = 83.3%
+No explanation yet
+X<sub>L</sub> =2 &pi;fL = 2 &pi; <sup>500</sup>/<sub>&pi;</sub> &times; 0.9 =900 &omega; ;X<sub>C</sub> =<sup>1</sup>/<sub>2&pi;fC = <sup>1</sup>/<sub>2&pi;<sup>500</sup>/<sub>&pi;</sub> &times; 2 &times; 10<sup>6</sup> = 10<sup>6</sup> &divide; 2000 ; X<sub>C</sub> =500 &omega; and X<sub>L</sub> =900 &omega; &there4; X<sub>L</sub> &ndash; X<sub>C</sub> =400 &omega;
+No explanation yet

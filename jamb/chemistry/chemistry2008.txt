@@ -1,0 +1,50 @@
+No Explanation.
+Presence of impurity in a substance lowers the melting point of the substance.
+<p>2Na + 2H<sub>2</sub>O &rarr; 2NaOH + H<sub>2</sub></p> <p>2moles of Na produce 2 mole of NaOH</p> <p>46g of Na produce 80g of NaOH.</p> <p>2.3g of Na will produce = <sup>2.3&times;80</sup>/<sub>46</sub></p> <p>= 4g</p>
+<p>2NaHCO<sub>3</sub>&nbsp;&nbsp; &mdash;&rarr; &nbsp; Na<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O<br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &Delta;</p> <p>2mole of NaHCO<sub>3</sub> gives 1 mole of CO<sub>2</sub></p> <p>2 (23 + 1 + 48)g of NaHCO<sub>2</sub> liberate (12 + 32)g of CO<sub>2</sub></p> <p>168g of NaHCO<sub>2</sub> liberate 22.4dm<sup>3</sup> of CO<sub>3</sub> at s.t.p</p> <p>168g of NaHCO<sub>2</sub> will liberate <sup>16.8&times;22.4</sup>/<sub>168</sub></p> <p>= 22.4dm<sup>3</sup></p>
+<p><sup>V</sup><sub>1</sub> / <sup>P</sup><sub>1</sub> = <sup>V</sup><sub>2</sub> /<sup> P</sup><sub>2</sub>(Charles law)</p> <p><sup>V</sup><sub>2 &nbsp;</sub>&nbsp;= <sup>P</sup><sub>1</sub><sup>V</sup><sub>1</sub> / <sup>P</sup><sub>2</sub></p> <p>= <sup>300&times;800</sup>/<sub>650</sub></p> <p>= 369.23 cm</p>
+No Explanation.
+No Explanation.
+The chemical properties of an element depends on the proton/electrons of the element.
+<p>Oxygen O<sub>2</sub> &rarr; 8 electrons in shells</p> <p>2 : 6, 1s<sup>2 </sup>2s<sup>2</sup> 2p<sup>4</sup></p> <table border="1" cellpadding="5" cellspacing="0" style="height:196px; width:237px"> <tbody> <tr> <td style="height:5px"> <p>&nbsp;</p> </td> <td style="height:5px"> <p>2s</p> </td> <td style="height:5px"> <p>&uarr;&darr;</p> </td> <td style="height:5px"> <p>&uarr;&darr;</p> </td> <td style="height:5px"> <p>1</p> </td> </tr> <tr> <td style="height:25px"> <p>1s</p> </td> <td style="height:25px"> <p>&uarr;&darr;</p> </td> </tr> <tr> <td style="height:19px"> <p>&uarr;&darr;</p> </td> </tr> </tbody> </table>
+In the periodic table of elements, thermal conductivity and electrical conductivity increases down the group and decreases across the period.
+<p><sup>23</sup><sub>11</sub>Na + <sup>1</sup><sub>0</sub>n &rarr; <sup>23</sup><sub>11</sub>Na&nbsp;&nbsp; Artificial transmutation.</p>
+Air steam is rich in CO2 and O2.
+Sodium aluminate III is added to water to remove large dirt particles.
+<p>To test for water, add a few drops of CoCl<sub>2</sub> cobalt II chloride to the solution, the colour of cobalt II chloride changes from blue to pink.</p>
+No Explanation.
+<p>NaCl &rarr; 23 + 35.5 = 58.5g/mol</p> <p>Solubility = <sup>117</sup>/<sub>58.5</sub></p> <p>= 2.0 moldm<sup>-3</sup></p>
+No Explanation.
+<p>H<sup>+</sup>)(OH<sup>-</sup>) = 10<sup>-14</sup></p> <p>Conc. Of H+ = 10<sup>-14</sup>/(OH<sup>-</sup>) = 10-14/1times;10-3 = 10<sup>-11</sup></p> <p>pH = log<sub>10</sub>(H<sup>+</sup>) = -log<sub>10</sub>10<sup>-11</sup></p> <p>= 11log<sub>10</sub>10 = 11.</p>
+<p>Basicity is the number of replaceable hydrogen ion, H<sup>+</sup> in one molecule of an acid.</p> <p>CH<sub>3</sub>COOH &rarr; CH<sub>3</sub>COO<sup>-</sup> + H<sup>+</sup></p> <p>&there4; CH<sub>3</sub>COOH<sup>-</sup> is monobasic.</p>
+<p>HCl + NaOH rarr; NaCl + H<sub>2</sub>O</p> <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; 1&nbsp;&nbsp;&nbsp;&nbsp; : &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1</p> <p><sup>C</sup><sub>a</sub><sup>V</sup><sub>a</sub>/<sup>C</sup><sub>b</sub><sup>V</sup><sub>b</sub> = <sup>n</sup><sub>a</sub>/<sup>n</sup><sub>b</sub></p> <p><sup>C</sup><sub>b</sub> = <sup>C</sup><sub>a</sub><sup>V</sup><sub>a</sub><sup> n</sup><sub>b</sub> /<sup>V</sup><sub>b </sub><sup>n</sup><sub>a = </sub><sup>0.005&times;32&times;1</sup>/<sub>25&times;1</sub></p> <p>= 0.064moldm<sup>-3</sup></p>
+No Explanation.
+<p>HCOOH = 0</p> <p>1 + C + 2(-2) + 1 = 0</p> <p>2 &ndash; 4 + C = 0</p> <p>-2 + C = 0</p> <p>C = 2</p>
+<p>NaClO &rarr; Sodium oxochlorate (I)</p>
+No Explanation.
+Explanation
+<p>Zn<sup>2+</sup> + 2e<sup>-</sup> &rarr; Zn<sub>(s)</sub></p> <p>2 &times; 96500C liberate 65g of Zn</p> <p>0.65g of Zn would be liberated by 0.65times;2times;96500/ 65</p> <p>= 2 &times; 965</p> <p>= 1930 coulombs</p> <p>Hg<sup>2+</sup> + 2e<sup>-</sup> ? Hg</p> <p>2 &times; 96500C liberate 201g of Hg</p> <p>1930 coulomb will liberate (1930&times;201) &divide; (2&times;96500)</p> <p>= 2.01g</p>
+Endothermic reaction is a reaction which absorbs heat from the surrounding.
+A catalyst speeds up the rate of a chemical reaction by lowering the activation energy of the reaction
+Decrease in concentration of reactants causes decrease in reactant collision in turn leads to decrease in reaction rate.
+<p>N<sub>2</sub>O<sub>4(g)</sub> &harr; 2NO<sub>2(g)</sub></p> <p>Equilibrium Constant = (NO<sub>2</sub>)<sup>2</sup> / N<sub>2</sub>O<sub>4</sub></p>
+No Explanation.
+<p>NH<sub>4</sub>NO<sub>3</sub> &nbsp; &mdash;&rarr; &nbsp; N<sub>2</sub>O + 2H<sub>2</sub>O<br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &Delta;</p>
+Hydrogen chloride gas is used in fountain experiment.
+No Explanation.
+No Explanation.
+Lead is used for making bullet and lead shots because it is very dense.
+<p>Al<sup>3+</sup> is precipitated when NaOH is treated with AlCl<sub>3</sub>.</p>
+<p>Iron ores include magnetite Fe<sub>3</sub>O<sub>4</sub></p> <p>Haematite, Fe<sub>2</sub>O<sub>3</sub></p> <p>Limonite, 2Fe<sub>2</sub>O<sub>3</sub> . 3H<sub>2</sub>O</p>
+No Explanation.
+If the silver mirror test is positive, the alkanal is present.
+No Explanation.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -6H<sub>2</sub>O<br/> C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + H<sub>2</sub>SO<sub>4</sub>&nbsp;&nbsp;&nbsp; &rarr;&nbsp;&nbsp;&nbsp; 6C</p>
+<table border="1" cellpadding="0" cellspacing="0" style="height:394px; width:339px"> <tbody> <tr> <td style="width:205px"> <p style="text-align: center;">Element</p> </td> <td style="width:205px"> <p style="text-align: center;">Carbon</p> </td> <td style="width:205px"> <p style="text-align: center;">Hydrogen</p> </td> </tr> <tr> <td style="width:205px"> <p>% mass by mass</p> </td> <td style="width:205px"> <p style="text-align: center;">92.3</p> </td> <td style="width:205px"> <p style="text-align: center;">7.7</p> </td> </tr> <tr> <td style="width:205px"> <p>Atomic mass</p> </td> <td style="width:205px"> <p style="text-align: center;">12</p> </td> <td style="width:205px"> <p style="text-align: center;">1</p> </td> </tr> <tr> <td style="width:205px"> <p>Mole ratio</p> </td> <td style="width:205px"> <p style="text-align: center;"><u>92.3</u></p> <p style="text-align: center;">12</p> <p style="text-align: center;">7.7</p> </td> <td style="width:205px"> <p style="text-align: center;"><u>7.7</u></p> <p style="text-align: center;">1</p> <p style="text-align: center;">7.7</p> </td> </tr> <tr> <td style="width:205px"> <p>Divide by smallest ratio</p> </td> <td style="width:205px"> <p style="text-align: center;"><u>7.7</u></p> <p style="text-align: center;">7.7</p> </td> <td style="width:205px"> <p style="text-align: center;"><u>7.7</u></p> <p style="text-align: center;">7.7</p> </td> </tr> <tr> <td style="width:205px"> <p>Whole n<u>o</u> ratio</p> </td> <td style="width:205px"> <p style="text-align: center;">1</p> </td> <td style="width:205px"> <p style="text-align: center;">1</p> </td> </tr> </tbody> </table> <p>Empirical Formula &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CH</p> <p>Molecular formula;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (CH)n = 26</p> <p>(12 + 1)n = 26</p> <p>13n = 26</p> <p>n = <sup>26</sup>/<sub>13</sub> = 2</p> <p>Molecular formula = C<sub>2</sub>H<sub>2</sub></p>
+No Explanation.
+No Explanation.
+No Explanation.
+Reduction of Alkanones with L1AlH4produces secondary alkanols.
+<p>C<sub>6</sub>H<sub>6</sub> + H<sub>2</sub> &rarr; C<sub>6</sub>H<sub>8</sub><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Cycloheaxane</p>
+PVC, polyrinyl chloride is used in the production of pipes.
+No Explanation.

@@ -1,0 +1,50 @@
+No explanation yet
+9<sup>2x – 1</sup> ÷ 27<sup>x – 1</sup> = 1 3<sup>2(2x – 1)</sup> ÷ 3<sup>3(x – 1)</sup> = 1 3<sup>4x – 2</sup><sup>– 3x – 3)</sup> = 3° 4x – 2 – 3x – 3 = 0 4x – 3x – 2 – 3 = 0 x – 5 = 0 x = 5
+√98 + √50 ÷ √32  = ((√49 × √2) – (√25 × √2)) ÷ √16 × √2 = (7√2 – 5√2)/4√2 = <sup>2√2</sup>/<sub>4√2</sub> = ½
+1 –  (2 <sup>1</sup>/<sub>3</sub> × 1<sup>1</sup>/<sub>4</sub>) + <sup>3</sup>/<sub>5</sub>  = 1 –  ( <sup>7</sup>/<sub>3</sub> × <sup>5</sup>/<sub>4</sub>) + <sup>3</sup>/<sub>5</sub>  Using BODMAS = 1 – (<sup>35</sup>/<sub>12</sub>) + <sup>3</sup>/<sub>5</sub> = – 79 ÷ 60 = – 1 (<sup>19</sup>/<sub>60</sub>)
+carry out multiplication in base 4 213<sub>4</sub> × 23<sub>4</sub> = 12231<sub>4</sub>
+U = (0, 2, 4, 6, 8, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30) P = (0, 6, 12, 18, 24, 30) Q = (0, 4, 8, 12, 16, 20, 24, 28) P ∪ Q = U – (P ∪ Q) = (2, 10, 14, 22, 26)
+1214<sub>5</sub> = 1 × 5³ + 2 × 5² + 1 × 5<sup>1</sup> + 4 × 5° = 125 + 50 + 4 + 5 = 184<sub>10</sub> Average in base 10 = <sup>184</sup>/<sub>4</sub> = 46 46<sub>10</sub> = 141<sub>5</sub>
+(<sup>1</sup>/<sub>0.06</sub> ÷ <sup>1</sup>/<sub>0.042</sub>)<sup> – 1</sup> = <sup>1</sup>/<sub>0.06</sub> × <sup>0.042</sup>/<sub>1</sub> = 0.7<sup> – 1</sup> = (<sup>7</sup>/<sub>10</sub>)<sup> – 1</sup> = 10 / 7 = 1.43
+log<sub>√2</sub>4 + log<sub>½</sub> 16+ log<sub>4</sub>32 log<sub>√2</sub>4 = x 4 = √2<sup>x</sup> (take logarithms to base 10 of both sides) log104 = log10√2<sup>x</sup> log104 = xlog10√2 ∴ = log<sub>10</sub>4 ÷ log<sub>10</sub>2 = 0.6021 ÷ 0.1505 = 4.00 log<sub>½</sub>16 = y (<sup>1</sup>/<sub>2</sub>)y = 16 log<sub>10</sub><sup>1</sup>/<sub>2</sub> = log<sub>10</sub>16 (take logarithms to base 10 of both sides) ∴ y = log<sub>10</sub>16 ÷ log<sub>10</sub><sup>1</sup>/<sub>2</sub> = 1.2041 ÷ 0.3010  = – 3.999 y ∼ – 4.0 then solve, log<sub>10</sub>32 = Z log<sub>10</sub>4<sup>z</sup> = log<sub>10</sub>32(take logarithms to base 10 of both sides) Zlog<sub>10</sub>4 = log<sub>10</sub>32 ∴ Z = log<sub>10</sub>32 ÷ log<sub>10</sub>4 = 2.5 Hence since, log<sub>√2</sub>4 + log<sub>½</sub>16 + log<sub>4</sub>32 Then, = X + Y + Z = 4 + ( – 4.0) + 2.5 =2.5
+cost price = N1800.00 5 oranges cost N40 Then 270 oranges will cost<sup> 270</sup>/<sub>5</sub> × 40 =N2,160.00 Selling price is now N2,160.00 Profit (gain) = selling price – cost price =N2,160 – N1800 = N360
+let the number of people be N Children = 22½ % of N Men = 47½ of N women = [100% – 22½ – 47½ %] of N = [100% – 70%] of N = 30% of N ∴  30% of N = 84 <sup>30</sup>/<sub>100</sub> × N = 84 N = (84 × 100) ÷ 30 = 280 No of men = 47 ½ of N = <sup>95</sup>/<sub>200</sub> × 280 =133
+3x – 5y = – 5 3x – 5y = – 5 …………………………(i) 4x – 7y + 8 = 0 4x – 7y = – 8 …………………………….(ii) 3x – 5y = – 5 ………………………….(i) ×4 4x – 7y = – 8 …………………………(ii)×3 12x – 30y = – 20 12x – 21y = – 24 y = 4 3x – 5y = – 5 3x – 5(4) = – 5 3x – 20 = – 5 3x = 20 – 5 x = 15/3 x = 5 x = 5, y = 4
+No solution yet
+5 + x ≤ 8 x ≤ 8 – 5 x ≤ 3 13 + x ≥ 7 x ≥ 7 – 13 x ≥ – 6 3 ≤ x ≤ – 6
+x α  (uv ÷ u + v) x = <sup>kuv</sup>/<sub>u+ v</sub> ∴ k = x(u + v) ÷ uv k = x(u + v)/uv u = 3, v = 1,  x = 3 k = x(3 + 1) / 3 × 1 = <sup>4x</sup>/<sub>3</sub> = (4 × 3) / 3 u = 3, v = 3 ; x = 3, k = 4 x = <sup>uvk</sup>/<sub>u + v</sub> = <sup>(4 × 3 × 3)</sup> /<sub>3 + 3</sub> =( 4 × 9) ÷ 6 = <sup>36</sup>/<sub>6</sub> x = 6
+<sup>h</sup>/<sub>(n – 2)</sub> = <sup>n+3</sup>/<sub>n</sub> n.n = (n + 3) (n – 2) n² = n (n – 2) + 3 (n – 2) n² = n² – 2n + 3n – 6 n² – n² + 2n + 3n + 6 = 0  – n = – 6 n = 6, common ratio: <sup>n</sup>/<sub>n–2</sub> = <sup>6</sup>/<sub>6–2</sub> = <sup>6</sup>/<sub>4</sub> =<sup>3</sup>/<sub>2</sub>
+x + 1 ≥ 0, y + x ≤ 0, y – x ≥ 0
+x² + 4 – (x² – 3x + 2) = PQ x² + 4 – x² + 3x – 2 = PQ 3x + 2 = PQ = 3x + 2
+No solution yet
+L = length W = weight L ∝ <sup>1</sup>/<sub>w</sub> ; k = LW K = 1.5 × 20 = 30 ∴ L = 30
+S<sub>n</sub> = n/2 (a + Tn) 252 = n / 2 ( – 16 + 72) 252 = n  / 2 × 56 =28n 252 = 28n ∴ n =252 ÷ 28 = 9
+4abx – 2axy – 12b²x + 6bxy 2ax (2b – y) – 6bx (2b – y) (2ax – 6bx) (2b – y) 2a (a – 3b) (2b – y)
+γ + α + β = 360°
+<XOY = 2 <XZY =2 × 45° = 90° Area of shaded portion = <XOY × πr<sup>2</sup>/360 – r<sup>2</sup>/2 sin < XOY = <sup>901</sup>/<sub>3604</sub> × <sup>22</sup>/<sub>7</sub> × 7 × 7 – ½ × 7 × 7 sin 90° = 38.5 – 24.5 = 14cm²
+A<sub>TP</sub> = ½  × h × (a+b) 21 =  ½ × h × (5 + 9) 21 = ½ × h × 14 = 7h h = <sup>21</sup>/<sub>7</sub> = 3cm
+PQ = PR x² + y² = (x – 2)² + (y – 1 )² squaring both sides x² + y² = (x – 2)² + (y – 1)² x² + y² = x² – 4x + 4 + y² – 2y + 1 x² – x² + y² – y² = – 4x – 2y + 5  – 4x – 2y + 5 = 0 ∴ 4x + 2y = 5
+ΔM = Δy ÷ Δx  ( – 1, – p) and ( – 2p, 2) Δy ÷ Δx = (2 + p) ÷ (1 – 2p) Then the equation of the line between ( – 1, – p) and ( – 2p, 2) y+ p = [(2 + p ) ÷ (1 – 2p)] (x+1) = [(2 + p)x ÷ (2 – 2p)] + [(2 + p) ÷ (1 – 2p)] = [(2 + p)x ÷ (2 – 2p)] + [(2 + p) ÷ (1 – 2p)] – p y = mx + c ∴ m = (2 + p) ÷ (1 – 2p) Since the line y + p = (2 + p)x ÷ (2 – 2p) + 2 + p / (1 – 2p) – p Is parallel to the line 2y + 8x – 17 = 0 It implies that they have the same gradient 2y + 8x – 17 = 0 2y = – 8x + 17 y = – 4x + (<sup>17</sup>/<sub>2</sub>) hence, 2 + p / 1 – 2p = – 4 2 + p = – 4(1 – 2p) 2 + p = – 4 + 8p p – 8p = – 4 – 2  – 7p = – 6 P = <sup>6</sup>/<sub>7 </sub>
+No solution yet
+No soultion yet
+PS = SR ∴ ΔPSR is an isosceles < P = <SPQ = 40° <R = <SRQ ∴ <SPQ = <SR = 40° < PSQ = < SRQ (alternate segment) ∴ < PSQ = 40°
+in ΔMOG MO = OQ (radii) <MOG = 2<MNQ = 2<MPQ <MPQ = <MNQ (angles at the same segment) <MOG = 2×40° = 84° 2x + 84° = 180° 2x = 180 – 84 2x = 96 x =<sup>96</sup>/<sub>2</sub> = 48°
+the bearing from R = 180° + 45° = 225°
+the midpoint of PQ is given as  [<sup> – 1 + ( – 3)</sup>/<sub>2</sub>, <sup>6 + ( – 4)</sup>/<sub>2</sub>] = [<sup> – 4</sup>/<sub>2</sub> , <sup>2</sup>/<sub>2</sub>] =( – 2, 1) The midpoint of QR is given as [<sup> – 3 +1</sup>/<sub>2</sub>, <sup> – 4 + ( – 4)</sup>/<sub>2</sub>] = ( – 1, – 4)
+F(0) = 4 ÷ (6 + 2cos θ;) maximum value between  <sup> – θ</sup>/<sub>2</sub> ≤ θ ≤ 2θ Differentiating F(0) f<sup> – 1</sup>(0)  = 8 sin θ ÷ (6 + 2 cos θ)<sup>2</sup> θ = 0 f<sup> – 1</sup>(0)  = 8 sin(0) ÷ (6 + 2 cos (0))<sup>2</sup>  = 8 × 0 ÷ 6 + 2 = °/<sub>8</sub> F<sup>1</sup>(0) = 0 θ = sin<sup> – 1</sup>(0) = 180° or 360° When θ = 180° F(180°) = 4 ÷ (6 + 2 cos θ;) = 4/ (6 + 2 cos 180°) = 4 ÷  (6 + 2( – 1)) =<sup>4</sup>/<sub>4</sub> = 1 When θ = 360° F(360°)= 4 ÷ (6 + 2 cos 360°) = 4 ÷ (6 + 2( – 1)) =<sup>4</sup>/<sub>4</sub> =1
+length of arc =  (θ ÷ 360)× 2πr  =(30 ÷ 360) × 2 × (<sup>22</sup>/<sub>7</sub>) × 21 =11cm
+Y = 3 sin( – 4x) <sup>dy</sup>/<sub>dx</sub> = 3 – 4 Cos ( – 4x) = – 12cos( – 4x)
+y = 3x² – x³ <sup>dy</sup>/<sub>dx</sub> = 6x – 3x<sup>2</sup> <sup>dy</sup>/<sub>dx</sub> = 0 Then, 6x – 3x² = 0 3x (2 – x) = 0 3x = 0; 2 – x= 0 2=x C = 0 or 2 d<sup>2</sup>y /dx<sup>2</sup> = 6 – 6x d<sup>2</sup>y/d<sup>2</sup>|<sub>x=2 </sub>= 6 – 6(0) = 6 – 12 = – 6 Maximum value Y<sub>max </sub>= 3x² – x³ = 3(2)² – (2)³ = 12 – 8 =6
+y = 2x² + 5x – 3 <sup>dy</sup>/<sub>dx</sub> = 4x + 5 <sup>dy</sup>/<sub>dx</sub>|<sub>x=1</sub> = 4(1) + 5 = 9
+∫<sup>3</sup><sub>2</sub>(x<sup>2</sup> – 2x)dx = [(x<sup>3</sup> ÷ 3) – x<sup>2</sup> + c]<sup>3</sup><sub>2</sub> = [((3<sup>3</sup>÷ 3) – 3<sup>3</sup> + c) – ((2<sup>3</sup> ÷ 3) – 2<sup>2</sup> +c )] =[(9 – 9 + c) – (<sup>8</sup>/<sub>3</sub> – 4 + c)] = [0 + c – <sup>8</sup>/<sub>3</sub> – 4 – c] = <sup>4</sup>/<sub>3</sub>
+x = Σfx ÷ Σf = 45 ÷ 15 = 3
+45° – N28.00 Then 1° – (N28.00 ÷ 45°) = 0.6222 135° naira value (N0.6222 × 135°) = N84.00
+<sup>n</sup>P<sub>3</sub> = n! ÷ (n – 3)! = (n(n – 1)(n – 2)(n – 3)!)÷ (n – 3)! =n(n – 1) (n – 2) <sup>n</sup>C<sub>4</sub> = n! ÷ (n – 4)!4! = (n(n – 1)(n – 2)(n – 3)(n – 4)!) ÷ 24(n – 4)! = (n(n – 1)(n – 2)(n – 3) ÷ 24 <sup>n</sup>P<sub>3</sub> – 6(<sup>n</sup>C<sub>4</sub>) = 0 n(n – 1)(n – 2) – 6 [n(n – 1)(n – 2)(n – 3) ÷ 24] = 0 24n(n – 1) (n – 2) – 6n (n – 1) (n – 2) (n – 3) = 0 6n (n – 1)(n – 2)[4 – (n – 3)] = 0 Divide throughout by  6n (n – 1)(n – 2) 4 – (n – 3 ) = 0 4 – n + 3 = 0 7 – n = 0 N = 7
+Σf = 120 12 + 20 + x + 21 + x – 1 + 28 = 120 2x + 80 = 120 2x = 40 x = 20
+x = <sup>Σx</sup>/<sub>N </sub>= 20 +  x ÷ 5 5 = 20 + x ÷ 5 25 = 20 + x 25 – 20 = x 5 = x S.D = √(Σ(x –   x̄)<sup>2</sup> ÷ N) = √(<sup>10</sup>/<sub>5</sub>) =√2
+ΣF = sum of people involved in the population ∴ Σf = 3 + 4 + 5 + 6 + 2 = 20
+No of black balls = 5 No of red balls = 3 Total number of balls = 5 + 3 = 8 P (picking a black ball) = <sup>5</sup>/<sub>8</sub> P (picking a red ball) = <sup>3</sup>/<sub>7 </sub>(without replacement) P (A and B) = P( A ∩ B) = P(A) × P(B) = <sup>5</sup>/<sub>8</sub> × <sup>3</sup>/<sub>7</sub> = <sup>15</sup>/<sub>36</sub> × 2 = <sup>15</sup>/<sub>28</sub>
+x = <sup>Σx</sup>/<sub>N</sub> = <sup>259</sup>/<sub>6</sub> = 43.17 Let us rearrange 30, 31, 43, 44, 55, 56 Median = 43 + 44 ÷ 22  = 43.5 Mean – median = 43.17 – 43.5 = 0.33
+<sup>4</sup>C<sub>2</sub> × <sup>3</sup>C<sub>1</sub> Hence, <sup>4</sup>C<sub>2</sub> = 4! ÷ 2!2! = <sup>24</sup>/<sub>4!</sub>  = 6 ways <sup>3</sup>C<sub>1</sub> = 3! ÷ 2! = <sup>6</sup>/<sub>2!</sub>  = 6 ways Hence, <sup>4</sup>C<sub>2</sub> × <sup>3</sup>C<sub>1</sub> = 6 × 3 = 18
+sum of the no divisible by 3 are: 3, 6, 3, 6, 6, 9, 6, 9, 9, 12 P (sum divisible by 3) =<sup> 12</sup>/<sub>36</sub> = <sup>1</sup>/<sub>3</sub>
+Rearrange the numbers 3, 4, 6, 9, 11, 15, 16, 19, 21, 23, 24, 27 Lowest no = 3 Highest no = 27 Range = highest no – lowest no = 27 – 3 = 24

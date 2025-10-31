@@ -1,0 +1,35 @@
+No solution available yet
+Ratio = 6 + 7 + 8 = 21<br>21 = N10.50<br>1 = 1050K/21 = 50K<br>6 = 6 x 50K = N3.00<br>7 = 7 x 50K = N3.50<br>8 = 8 x 50K = N4.00<br>the Largest share = N4.00
+No solution available yet
+Log<sub>2</sub>a = Log<sub>8</sub>4<br>Log<sub>2</sub>a = Log<sub>8</sub>8<sup>2/3</sup> = 2/3Log<sub>8</sub>8 = 2/3 x 1<br>Log<sub>2</sub>a = 2/3<br>Recall; If Log<sub>a</sub>x = y &lt;´ ay = x<br>Log<sub>2</sub>a = 2/3<br>2<sup>2/3</sup> = a
+No solution available yet
+A.P 11, 4, -3<br>1st term = 11<br>A.P = a, a + d, a + 2d ...... a + (n - 1)d<br>If a = 11<br>a + d  = 4<br>d = 4 - 11 = -7<br>nth term = a + (n-1)d<br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp= 11 + (n-1)(-7)<br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp= 11 - 7n + 7<br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp= 18 - 7n
+16/9, x, 1, y => a, ar, ar<sup>2</sup>, ar<sup>3</sup><br>ar<sup>2</sup> = 1 => 16r<sup>2</sup>/9 = 1 => 16r<sup>2</sup><br>9 => r<sup>2</sup> = 9/16 => r = 3/4<br>ar<sup>2</sup> = y = ar<sup>2</sup> x r = 1 x 3/4 = 3/4<br>x xy = 4/3 x 3/4 = 1
+No solution available yet
+6x - 1/x<sup>2</sup> + 4x - 5</span></div></div><br>when x = 1, x<sup>2</sup> + 4x - 5 = 1<sup>2</sup> + 4 - 5 = 0<br>when x = -5, x<sup>2</sup> + 4x - 5 = (-5)<sup>2</sup> + 20 - 5<br>25 - 20 - 5 = 0, x = -5 or 1
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+No solution available yet
+log<sub>10</sub>x = 2.3675 => x = 0.023<br>log<sub>10</sub>y = 2.9738 => y = 0.094<br>x + y = 0.117
+No solution available yet
+No solution available yet
+<div class="eq-c">Note: sin20<sup>o</sup> = cos70<sup>o</sup> hence <div class="fraction"><span class="fr_num">sin 20<sup>o</sup>/cos 70<sup>o</sup></span></div> + <div class="fraction"><span class="fr_num">cos 25<sup>o</sup>/sin 65<sup>o</sup></span></div></div><br>cos25<sup>o</sup> = sin65<sup>o</sup> = 1 + 1 = 2
+x<sup>2</sup> = 12<sup>2</sup> + 5<sup>2</sup><br>x<sup>2</sup> = 144 + 25<br>x<sup>2</sup> = 169<br>x = √169 = 13cm
+No solution available yet
+Mean of 20 observations = 4<br>All the observations = 20 x 4 = 80<br>Largest observed value = 23<br>Remaining observation = 80 - 23 = 57<br>mean of observation = 57/19 = 3
+No solution available yet
+at least 10 =>  10<br>6/36 = 1/6
+2r, 6w, 5b balls<br>Total balls = 2 + 6 + 5 = 13 balls p(black) = 5/13

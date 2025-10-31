@@ -1,0 +1,50 @@
+In CE connection, gain  = I<sub>C</sub>/ I<sub>B</sub> If I<sub>B</sub> = 0 Gain (β) = I<sub>C</sub>/0 = α (saturation)
+Gamma rays are neither deflected by electric nor magnetic field
+The band theory explains the concept of valance bands, k- band, conduction band etc for conductors, insulator and semiconductors
+After 16 days, it remains 1/16. Fraction that has decayed is 1 – 1/16 =1s/16
+Pentavalent elements when used as impurities doping produce n-type semiconductors
+Fusion is when smaller nodes combined to form one large node.
+eV = hf                 f = frequency eV= 3.3*e           = 3.3*1.6*10<sup>-19</sup>  f = eV/λ = 3.3*1.6*10<sup>-19</sup> / 6.6*10-34  Hz f = 8 *1014 Hz
+A rectifier converts a.c. supply to d.c. supply and a diode (p-n) can perform that function in combination with other circuit elements
+A forward biased p-n junction has narrow deflection layer which permits current to flow
+Thermometer → Heat Emission → Leave
+for equilibrium T sin 30 = 75<sup>T</sup>/<sub>2 </sub>= 75 T = 150N
+Smoke particle in air move randomly
+if X cos θ = 0  cos θ = 0 therefore θ = Cos<sup>-1</sup> (0) = 90°
+P = FXV F = P/V = 10*10<sup>3</sup>/32 = 2.5 * 10<sup>3</sup>N
+Ve = escape velocity Ve = √2gr = 2*10*6.4*10<sup>6</sup> Ve = 1.13 * 19<sup>4</sup>m/s          Ve = escape velocity Ve = √2gr = 2*10*6.4*10<sup>6</sup> Ve = 1.13 * 19<sup>4</sup>m/s          
+Viscosity is independent of the pressure of a fluid
+For R = 3H(u<sup>2</sup> sin 2θ)/g = (3u<sup>2</sup>sin2θ)/2g → Sin 2θ = 3/2 sin<sup>2</sup>θ Slotting the options one by one the only feasible answer is θ = 53° 
+Energy Density mgh * (m/v) kgms<sup>-2</sup> *m * kgm<sup>-3</sup> kg<sup>2</sup>m-1s<sup>-2</sup>
+Protons and neutrons except in radioactivity are not transferred
+NiFe Accumulator uses KOH as electrolyte
+A radio set works on low d.c. voltage. The transformer steps down the a.c voltage to a low a.c voltage which is then rectified in to d.c.
+For capacitors, current leads voltage by π/2 (90°)
+P = V<sup>2</sup>/R  =240<sup>2</sup>/960 = 60 W
+IR = 5 – (50/1000) = 4.95 A As G & R are in parallel, voltage across them are the same, therefore (50mA)(5) = 4.95R =(50/1000)5 = 4.95R R = 0.25/4.95 = 0.05Ω
+V<sub>eff</sub> = V<sub>dc</sub> = V<sub>rms</sub> = 12V
+M = ZIT Z = M/IT (which is constant by a given substance) therefore (<sup>M<sub>1</sub></sup>/<sub>I1T1</sub>) =  (<sup>M<sub>2</sub></sup>/<sub>I2T2</sub>) 2/(0.5*3) = m/ (1.5 * 1) m = 2g
+C = (EA)/d The tuning of the radio varies the distance between the plates
+Theorem says maximum power is transferred when n = 50% n = (R/R+r) * 100 50 = (R/R+r) * 100 ½ = R/(R+r) 2R = R + r therefore R = r
+C1 = (E<sub>0</sub>A)/d C2 = (E<sub>r</sub>E<sub>0</sub>.A )/ d  (for material as dielectric) C2/C1 = ((E<sub>r</sub>E<sub>0</sub>.A )/ d  ) * (d/E<sub>0</sub>.A  ) 6/3 = E<sub>r</sub> therefore E<sub>r </sub>= 2
+1/u + 1/v = 1/f 1/75 + 1/25 = 1/f f = n5/4 f = 18.75cm
+From the graph, T = 4s therefore f = 1/T = 1/4  = 0.25Hz
+Reference to a concave mirror when u = 2f i.e object is placed at entre of curvature) I mage is at c and exactly the same size as object
+Y = a sin(isoπt - πx/4) y = a sin(t - φx) Comparing πx/4 = φx φ = 2π/π<sup>π</sup>/<sub>4</sub> = 2π/ π π = 8 Also  φ= phase difference = 45°  = <sup>π</sup>/<sub>4</sub> φx = 2πx/8  = <sup>π</sup>/<sub>4</sub> ¼ = <sup>x</sup>/<sub>4</sub> therefore x = 1cm
+An object is seen either by the light it produce itself (luminous objects) or by the light from other it reflects (non-luminous)
+N = <sup>r.d</sup>/<sub>a.d</sub> 4/3 = 80/a.d a.d1 = 60cm Also;  4/3 = 60 a.d<sub>2</sub> a.d<sub>2</sub> = 45cm Δ in a.d = 60cm – 45cm  = 15 cm
+For a closed pipe f<sub>1</sub> = 3f<sub>0</sub>, f<sub>1</sub> = v/λ f<sub>1</sub> = 3v/4l → 3v/4l = v/λ therefore λ = 41/3  = 4 * 33 λ = 44 cm
+Stress α strain can be  reduced to f α e (Hooke’s law). THUs the graph of stress α strain is same as that of f α e. All points retaining  the usual meaning
+P = r.o * 1000 (kgm<sup>-3</sup>) p = 19.2*1000  = 19200kgm<sup>-3</sup> p=m/v,  v = m/p therefore v = 2.4/19200 v= 1.25*10<sup>-4</sup>m<sup>3</sup>
+A thermo flask is redesigned to maintain the temperature of its content. heat gain or loss
+Heat from heater = IVT = 2*240*T Heat gained by water = mcΔQ =2.5*4200*(180-52) = 504000 ∴ 2*240*t = 504000 t=504000/480 t=1.05 * 103<sup>s</sup>
+The expansion of the gas causes the liquid to go down in the stem
+The petrol evaporates and takes heat from the finger which makes the trigger cool
+For flotation, weight (w) = Up thrust (u) i.e forces in equilibrium
+From Boyle’s Law v α 1/p (At constant temperature) v = k/p  of K = vp
+P1V1/T1 = P2V2/T2 At constant volume P α T
+Humidity is the degree of moistness of the air , if it is low, it means the air is dry
+The pressure of the gas pushes the liquid up in the other limb → Pg ≥ P<sub>atom</sub> + Pressure of liquid P<sub>gn</sub> = P<sub>atm</sub> + λ = 76cm + 10cm = 86cm of Hg 
+No explanation
+No explanation
+No explanation

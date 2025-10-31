@@ -1,0 +1,50 @@
+<p>S = 0.2m, m = 0.01kg, &micro; = 0.1<br /> W.D = F &times; s<br /> = (&micro;mg) &times; s<br /> = 0.1 &times; 0.01 &times; 10&nbsp; &times; 0.2<br /> = 2 &times; 10<sup>-3</sup> J</p>
+<p>Elastic potential energy stored in string = Potential energy possessed by the mass at height h<br /> &frac12; ke2 = mgh<br /> &frac12; &times; 500 &times; (0.02)<sup>2</sup> = 5 &times; 10<sup>-3</sup> &times; 10 &times; h<br /> h = 0.1 &times; 10<sup>3 </sup>&divide;<sup> </sup>5 &times; 16<br /> h = 2cm</p>
+<p>Volume of liquid displaced = &pi;r<sup>2</sup>h = &pi;(0.01)<sup>2</sup>h<br /> Weight of liquid displaced = p.v &times; g<br /> = 1000 &times; &pi;(0.01)<sup>2</sup> &times; h &times; 10<br /> weight of test tube = <sup>8.8</sup>/<sub>1000</sub> &times; 10 N<br /> for flotation ;<br /> <sup>8.8</sup>/<sub>1000</sub> &times; 16 = 1000 &times; &pi;(0.01)<sup>2</sup> &times; h &times; 10<br /> h = <sup>0.088</sup>/<sub>&pi;</sub> (m)<br /> = 2.8cm</p>
+<p>Reading = (M + <sup>v</sup>/<sub>100</sub>)cm<br /> M = reading in main scale<br /> V = reading on venire scale<br /> &there4; reading = (1.6 + <sup>4</sup>/<sub>100</sub>) cm<br /> = 1.64cm</p>
+<p>Flow rate(Q) = Area (A) &times; Velocity of flow(V)<br /> &there4; Q = A &times; V<br /> Q = 0.5 &times; 60 = 30 m3/s<br /> Also Q= <sup>Volume</sup>/<sub>time</sub><br /> &there4; Volume = Q &times; time<br /> = 30m3/s &times; 20s<br /> = 600 m<sup>3</sup></p>
+<p>At limiting equilibrium, &micro; = tan &theta;<br /> &micro; tan 20 = <sup>1</sup>/<sub>&radic;3</sub></p>
+<p>Ft = mv &ndash; mu<br /> Football initially at rest&nbsp;&nbsp; &rarr; u = 0<br /> &there4; Ft = mv<br /> v = <sup>Ft</sup>/<sub>m</sub> = 100 &times; <sup>0.8</sup>/<sub>0.8</sub><br /> = 100 m/s</p>
+Surface tension makes the surface of a liquid behaves like and elastic skin.
+<p>P = <sup>F</sup>/<sub>A</sub> and A = &pi;r<sup>2</sup><br /> P = 7.7 &times; 10<sup>-2</sup>/ <sub>&pi;(10</sub><sup>-5</sup><sub>)</sub><sup>2</sup>&nbsp; N/m<sup>2</sup><br /> = 2.45 &times; 10<sup>8</sup> N/m<sup>2</sup></p>
+The direction of motion at any instance for a body in circular motion is always tangential.
+<p>30(4s &ndash; 15) = F(90 &ndash; 4s)<br /> F = <sup>30 &times; 30</sup>/<sub>45</sub><br /> = 20N</p>
+no explanation.
+Satellites used for cable Tvs e.g for viewing live football matches. The satellites must be in a parking orbit.
+<p>R.H = <sup>V.R</sup>/<sub>S.V.P</sub> &times; 100<br /> = <sup>10</sup>/<sub>17.50</sub> &times; 100<br /> = 57.14%</p>
+<p>v = fd<br /> &lambda; = v/fo = <sup>340</sup>/<sub>340</sub> = 1m<br /> at Fo l = <sup>&lambda;</sup>/<sub>2</sub><br /> l = &frac12;&nbsp; = 0.5m</p>
+<p>u = 100cm, v = 25cm<br /> M = <sup>v</sup>/<sub>u</sub> = <sup>25cm</sup>/<sub>10cm&shy;</sub><br /> = 2.5</p>
+no explanation.
+<p>For a closed pipe<br /> at fo l = <sup>&lambda;</sup>/<sub>4</sub><br /> &lambda; = 4l<br /> f<sub>o</sub> = <sup>v</sup>/<sub>&lambda;</sub><br /> = <sup>v</sup>/<sub>4l</sub></p>
+<p>V = &radic;(<sup>E</sup>/<sub>P</sub>)<br /> E = Young Modulus<br /> P = Density<br /> &there4; v = &radic;(7 &times; 10<sup>10</sup>/2.7 &times; 10<sup>3</sup>)<br /> =&nbsp; 5.1 &times; 10<sup>3</sup> m/s</p>
+<p>L2 = l1(1 + &alpha;&theta;)<br /> l2 = 20(1 + (1 &times; 10<sup>-6</sup> &times; (40 -20)))<br /> l2 = 20(1.00022)<br /> = 20.0044 m</p>
+<p>n = 360/&theta; - 1<br /> &theta; = 0 (parallel mirror)<br /> n = 360/&theta; - 1<br /> = &alpha; &ndash; 1<br /> = &infin; (infinity)</p>
+Fog or mist are similar sever mist(fog) is the one that reduce visibility.
+Light rays, from object placed at the principal focus(f) after reflection are parallel.
+<p>Intensity &alpha; (Distance)2<br /> E &alpha; &lambda;2<br /> <sup>E1</sup>/<sub>E2</sub> = &lambda;<sub>1</sub><sup>2</sup>/ &lambda;<sub>2</sub>2<br /> if &nbsp;&lambda;<sub>2</sub> = 2 &lambda;<sub>1</sub><br /> <sup>E1</sup>/<sub>E2</sub> = &lambda;<sub>1</sub><sup>2</sup>/ 4&lambda;<sub>2</sub><sup>2</sup><br /> = &lambda;<sub>1</sub><sup>2</sup>/ 2(2)&lambda;<sub>2</sub><sup>2</sup><br /> = &nbsp;&lambda;<sub>1</sub><sup>2</sup>/ 4&lambda;<sub>2</sub><sup>2</sup><br /> = &frac14;<br /> = 4</p>
+<p>P &times; t = mc&Delta;&theta;<br /> 2000 &times; 10 &times; 60 = C &times; 30<br /> C = 4 &times; 10<sup>4</sup> Jc<sup>-1</sup></p>
+<p>Q = &delta; &times; A &times; k &times; t<br /> Q = quantity of heat<br /> &delta;= thermal conductivity<br /> k = temp gradient<br /> A =surface area<br /> t = time<br /> &there4; A = Q/ &delta; &times; k &times; t<br /> = 1.2 &times; 106 &divide; (400 &times; 30 &times; 1)<br /> = 100m<br /> &asymp; 10 &times; 10<sup>2</sup>m</p>
+Charging by induction produces an opposite charge
+<p>P = I<sup>2</sup>R<br /> I<sup>2</sup> = <sup>P</sup>/<sub>R</sub> = <sup>18</sup>/<sub>2</sub><br /> I = 3A<br /> R<sub>eq</sub> = (2||2) + 2<br /> = (<sup>2&times;2</sup>/<sub>2+2</sub>) + 2 = 3&Omega;<br /> &there4; P = I<sup>2</sup>R<sub>eq</sub><br /> = 3<sup>3</sup>.3<br /> = 27w</p>
+Optical fibre works on the principle of total internal reflection. The closest option is C
+<p>(R<sub>1</sub>||R<sub>2</sub>) &alpha; (R<sub>1</sub> &alpha; R<sub>2</sub>) and I &alpha; <sup>1</sup>/<sub>R</sub></p>
+<p>A = 60<sup>o</sup> (equilateral &Delta;)<br /> n = Sin(<sup>A+Dm</sup>/<sub>2</sub>) &divide; Sin <sup>A</sup>/<sub>2</sub><br /> <sup>3</sup>/<sub>2</sub> = Sin (<sup>60+Dm</sup>/<sub>2</sub>) &divide; Sin 30<br /> 3/2 &times &frac12; = Sin (<sup>60+Dm</sup>/<sub>2</sub>)<br /> Sin (<sup>60+Dm</sup>/<sub>2</sub>) = &frac34;<br /> <sup>60+Dm</sup>/<sub>2</sub> = Sin<sup>-1</sup>(<sup>3</sup>/<sub>4</sub>)<br /> = 48.6<br />Dm = 37.2<sup>o</sup></p>
+<p>R<sub>1</sub> = Pl<sub>1</sub>/A<sub>1</sub> , R<sub>2</sub> = Pl<sub>2</sub>/A<sub>2</sub><br /> l<sub>2</sub> = 2l<sub>1</sub>, A2 = <sup>A1</sup>/<sub>2</sub><br /> R<sub>2</sub>/R<sub>1</sub> = Pl<sub>2</sub>/A<sub>2</sub> &times; A<sub>1</sub>/Pl<sub>1</sub><br /> = 4Pl<sub>1</sub>/A<sub>1</sub> &times; A<sub>1</sub>/Pl<sub>1</sub><br /> = 4 <br />R<sub>2</sub> = 4R<sub>1</sub> = 4(5)</p>
+<p>W = QV<br /> V = <sup>W</sup>/<sub>Q</sub><br /> V = 4.8 &times; 10<sup>-17</sup> &divide; 1.6 &times; 10<sup>-19</sup><br /> = <sup>4.8</sup>/<sub>1.0</sub> &times; 10<sup>-17+19</sup><br /> = 3 &times; 10<sup>2</sup><br /> = 300v</p>
+Magnetic force exist at a profit if it is strengthened at a particular point
+An electromagnet should be early magnetized and demagnetized
+Using ROYGBIV
+For Intermittent Supply of electricity
+At minimum deviation, the light ray passes symmetrically through the process, which makes I = e
+<p>M = Zit<br /> I = M/Zt<br /> I = 0.99 &times; 10<sup>4</sup> &divide; 3.3 &times; 40 &times; 60<br /> I = 1.25 A<br /> Correction 1.25A &ndash; 1.20A<br /> &nbsp;= 0.05A</p>
+<p>800 &rarr; 400 &rarr; 200 &rarr; 100 &rarr; 50<br /> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&darr; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&darr; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&darr; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&darr;<br /> &nbsp;&nbsp;&nbsp;4 days&nbsp;&nbsp;4 days&nbsp;&nbsp;4 days&nbsp;&nbsp;4 days<br /> All = 16 days</p>
+<p>E = NBWA<br /> E = 50 &times; 0.4 &times; 0.4 &times; 10<br /> = 80V</p>
+<p>Um. Ip = &lambda;<br /> 5 &times; 10<sup>-10</sup> times Up = 6.6 &times; 10<sup>-34</sup><br /> Up = <sup>6.6</sup>/<sub>5</sub> &times; 10<sup>-34+10</sup><br /> = 1.32 &times; 10<sup>-24</sup> Ns</p>
+<p>F = qV B Sin &theta;<br /> for Fmax &theta; = 90<sup>o</sup><br /> &there4; Fm = qVB<br /> if F = <sup>Fm</sup>/<sub>2</sub> = &frac12; qVB Sin &theta;<br /> sin &theta; = &frac12;<br /> &theta; = Sin<sup>-1</sup> (&frac12;)<br /> = 30<sup>o</sup></p>
+<p>&Lambda;f &ndash; &Phi; = &frac12; mv<sup>2</sup><br /> &lambda;f = stopping potential.<br /> &lambda;f = &Phi; + &frac12; mv<sup>2</sup><br /> = 0.34 + 1.83<br /> = 2.17V</p>
+<p>I = 10 Sin wt<br /> = 10 Sin 120 &pi;t<br /> I<sub>rms</sub> = <sup>I0</sup>/<sub>&radic;2</sub> = <sup>10</sup>/<sub>&radic;2</sub><br /> P = I<sub>rms</sub><sup>2</sup>.R<br /> = <sup>10</sup>/<sub>&radic;2</sub> &times; 12<br /> P = <sup>100</sup>/<sub>2</sub> &times; 12<br /> = 600W</p>
+<p>E = Mc<sup>2</sup><br /> Toss in mass = <sup>0.01</sup>/<sub>100</sub> &times 1<br /> = 0.0001gf<br /> E = 0. 0001 &times; (3 &times; 10<sup>8</sup>)<sup>2</sup><br /> = 9 &times; 10<sup>9</sup> J</p>
+This makes move current to flow because the depletion (DL) is reduced
+<p>E = &lambda;f<br /> = 6.6 &times; 10<sup>-34</sup> &times; 8 &times; 10<sup>14</sup><br /> = 52.8 &times; 10<sup>-34 + 14</sup><br /> = 52.8 &times; 10<sup>-20</sup><br /> = 5.28 &times; 10<sup>-19</sup> J</p>
+<p>For metals, R<sub>t</sub> =R<sub>o</sub>(1 + &alpha;t)<br /> &rarr; R &alpha; T<br /> for semi-conductor, R &alpha; <sup>1</sup>/<sub>T</sub></p>
+Building energy is one involved in nuclear fusion.

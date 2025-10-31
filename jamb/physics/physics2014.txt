@@ -1,0 +1,50 @@
+Parallax error is the error caused due to noting the reading from the side of the Rule.
+Displacement is a vector quantity, that is it has magnitude and direction.
+Torque and Momentum have both magnitude and direction, so they are vector quantities.
+No Explanation Yet
+The region of zero acceleration is the region where the velocity is constant i.e NS.
+Applying Newton's equation of motion; v²= u²+ 2as Since the car accelerates from rest, u = 0 <br/> Hence, v²= 2 × 3 × 24; v = √ (6 × 6 × 4) = 6 × 2 = 12m/s
+V = √(2gH) = √(2 × 10 × 6.4 × l0<sup>6</sup>) = 11.3km/s
+The mass of the object is constant while the weight may vary depending on the acceleration due to gravity. W=mg; m = W/g; W<sub>1</sub>/g <sub>1</sub> = W<sub>2</sub>/g<sub>2</sub></br>Since g<sub>2</sub>= 1/3g<sub>1</sub> ∴ W2= 80/g × g/3; W <sub>2</sub> = 80/3 = 26.67N = 27N
+For an object to be in equilibrium when acted upon by several parallel force, the vector sum of the forces must be zero.
+No Explanation Yet
+The kinetic energy of the object just before hitting the ground is the same as its potential energy = mgh = 20 × 10 × 10 = 2000J.
+No Explanation Yet
+Efficiency = M.A/V.R; M.A = 75/100 × 4 = 3 ; M.A = load/effort; effort = load/M.A = 1000/3 = 333.33N
+No Explanation Yet
+For a wheel and axle, V.R = Radius of wheel/radius of axle = 800/200 = 4; M.A = load/effort = 800N/250N = 3.2; Hence, efficiency = M.A/V.R × 100 = 3.2/4 × 100 = 80%
+No Explanation Yet
+Dew is the small droplets of water that settles on grasses in the open atmosphere in the early hours of the day.
+T(K) = T°C + 273; Hence T°C = T(K)- 273 = 20 - 273 = -253°C.
+Volume deals with cubic expansivity; cubic expansivity, γ = 3α = 3 × 9 x 10⁻⁶ K⁻¹ = 2.7 x 10⁻⁵K⁻¹ ; V₂ = V₁(1 + γ ∆θ) ; ∆θ = T₂ - T₁ = (50-20)°C = 30°C; V₂ = 2 x 10⁴[1 + 2.7 x 10⁻⁵ × 30]; V₂ = 20016.2cm³.
+P<sup>a</sup><br/>V<sup>b</sup>T<sup>c</sup> = constant reduces to Charles law if a = 0, b = 1 and c = -1
+The heat capacity of a substance is the amount of heat required to change its temperature by one degree.
+No Explanation Yet
+No Explanation Yet
+No Explanation Yet
+The distance between two successive crests or troughs of a wave is the same as its wavelength Hence λ = 15cm =0.15m;  Velocity = fλ Frequency, f = v/λ = 300/0.15 = 2.0 × 10³Hz.
+Distance from the hill, x = vt/2 = 340 × 0.8/2 = 136m.
+length of resonating column = 3λ/4 = 3 × 40cm/4 = 30cm.
+Linear magnification = image distance/object distance = 0.25m/10m = 2.5x10⁻²
+A concave mirror has a real focus; 1/f = 1/v + 1/u 1/v = 1/f - 1/u = 1/2 -1/8; v = 2.7cm.
+In a compound microscope, the objective and the eye piece focal lengths are short.
+No Explanation Yet
+No Explanation Yet
+Charge stored in a capacitor Q = 1/2CV² =1/2 × 0.1 × 10² = 5C
+Given the connected capacitors, <br/>the effective capacitance, is calculated thus;<br/>(3 parallel 2 μf) + serial 2μf + 3μf = <br/>(6μf)+ serial 2μf + 3μf ; 1/C = 1/6 + 1/2 + 1/3 = 6/6 = 1μf<br/>Hence, the effective capacitance = 1μf
+No Explanation Yet
+The resistance of the metal, <br/>R = ρl/A where ρ = resistivity, l= length,<br/> A = cross-sectional area, R= resistance <br/>ρ = RA/l = 6 × 0.8 × 10⁻⁶/4 = 1.2x10⁻⁶Ωm.
+A 300Ω resistor is connected to it in parallel i.e 300 × 200/(300+200) = 120Ω
+No Explanation Yet
+No Explanation Yet
+No Explanation Yet
+It is a step-up transformer because the number of turns in the secondary is higher than that of the primary.
+No Explanation Yet
+The reacion is fusion because it involves two smaller nuclei joining to form a larger nucleus with the release of neutrons
+No Explanation Yet
+Mass deposited during electrolysis, <br/>m = ZIt = 3.3 x 10⁻⁷ × 4 × 2 x 60 x 60 = 9.5 x 10⁻³kg
+No Explanation Yet
+No Explanation Yet
+No Explanation Yet
+No Explanation Yet
+No Explanation Yet

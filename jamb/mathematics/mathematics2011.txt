@@ -1,0 +1,50 @@
+No explanation
+2q3<sub>5</sub> = 77<sub>8</sub> 2 × 5² + q × 5<sup>1</sup> + 3 × 5° = 7 × 8<sup>1</sup> + 7 × 8° 50 + 5q + 3 = 56 + 7 53 + 5q = 63 5q = 63 – 53 5q = 10 Q = <sup>10</sup>/<sub>5</sub> = 2
+3 &frac23; X &frac56; X &frac23;  ÷ <sup>11</sup>/<sub>15</sub> X ¾ X <sup>7</sup>/<sub>7</sub><sup>= 11</sup>/<sub>2</sub> × <sup>5</sup>/<sub>6</sub> × <sup>2</sup>/<sub>3</sub> ÷ <sup>11</sup>/<sub>270</sub> <sup>= 55</sup>/<sub>27</sub> ÷ <sup>11</sup>/<sub>270</sub> = <sup>55</sup>/<sub>27</sub>  × <sup>270</sup>/<sub>11</sub> = 50
+S.I = <sup>PTR</sup>/<sub>100</sub> = <sup>5000 </sup><sup>× 9/12 × 4</sup>/<sub>100</sub> = 50 × 3 × 1 = N150
+M:N:Q = 5:4:3 ∴ M = 5, N = 4, Q = 3 <sup>2N – Q</sup>/<sub>M</sub> = <sup>2 </sup><sup>× 4 – 3</sup>/ <sub>5</sub> = <sup>8 – 3</sup>/<sub>5</sub> = <sup>5</sup>/<sub>5</sub> = 1
+(16/81)<sup>1/4</sup>  ÷ (<sup>9</sup>/<sub>16</sub>) – <sup>½</sup> = (2<sup>4</sup>/3<sup>4</sup>)<sup>1/4</sup>  ÷ (<sup>16</sup>/<sub>9</sub>)<sup>½</sup> = 2/3 ÷ (4<sup>2</sup>/3<sup>2</sup>)<sup>½</sup> = <sup>2</sup>/<sub>3</sub> ÷ <sup>4</sup>/<sub>3</sub> = <sup>2</sup>/<sub>3 </sub> × <sup>3</sup>/<sub>4</sub>  = ½
+log<sub>3</sub> 18 + log<sub>3</sub> 3 – log<sub>3</sub> x = 3 log<sub>3</sub><sup>(18 </sup><sup>× </sup><sup>3)</sup>/<sub>x</sub> = 3 3³ = <sup>54</sup>/<sub>x</sub> 27 = <sup>54</sup>/<sub>x</sub> 27x = 54 x =<sup>54</sup>/<sub>27</sub> x = 2
+<sup>(2 – √5)</sup>/<sub>(3 – √5)</sub> × <sup>(3+√5)</sup>/<sub>(3 – √5)</sub> = 6 + 2√5 – 3√5 – 2√25) ÷ (9 + 3√5 – 3√5 – √25) = (6 – √5 – 5) ÷ 9 – 5 =<sup> 1 – √5</sup>/<sub>4</sub>
+(√2 + <sup>1</sup>/<sub>√3</sub>)(√3 – <sup>1</sup>/<sub>√3</sub>) √4 – <sup>√2</sup>/<sub>√3</sub> + <sup>√2</sup>/<sub>√3</sub> – <sup>1</sup>/<sub>√9</sub> 2 – <sup>1</sup>/<sub>3</sub> = <sup>6 – 1</sup>/<sub>3</sub> <sup>5</sup>/<sub>3</sub>
+P∩Q = (c)
+<sup>n</sup>C<sub>r</sub> = <sup>n!</sup>/<sub>(n – r)!</sub> = 7!/(7 – 3)! = <sup>7!</sup>/<sub>4! </sub> = (7 × 6 × 5 × 4) ÷ 4! = 210ways
+T = KR<sup>2</sup> + M /3 3T = KR² + M 3T – M = KR² <sup>3T–M</sup>/<sub>K</sub> = R<sup>2</sup> R = √(<sup>3T – M</sup>/<sub>K</sub>)
+(x³ – 2x² +3x – 3) ÷ (x² + 1) = (x – 2) remainder (2x – 1)
+9y² – 16x² = (3y – 4x) (3y + 4x)
+– 2x – 5y = 3 ………………………….(i) x + 3y = 0 …………………………….(ii) x = – 3y substitute in equation (i)  – 2 ( – 3y) – 5y = 3 6y – 5y = 3 y = 3 Recall that, x = – 3y ∴ x = – 3(3) = – 9 x = – 9, y = 3
+x ∝ √y ∴ x = k√y 81 = k√y K = <sup>81</sup>/<sub>3</sub> = 27 ∴ x = 27√y y = 1<sup>7</sup>/<sub>9</sub>= <sup>16</sup>/<sub>9</sub> x = 27 × √<sup>16</sup>/<sub>9</sub> = 27 × <sup>4</sup>/<sub>3</sub> = 9 × 4 = 36
+T ∝ <sup>1</sup>/<sub>R</sub><sup>3</sup> ∴ T = <sup>K</sup>/<sub>R</sub><sup>3</sup> K = TR³ K =<sup>2</sup>/<sub>81</sub> × 3<sup>3</sup> = <sup>2</sup>/<sub>81</sub> × 27 K = <sup>2</sup>/<sub>3</sub> ∴ T =<sup>2</sup>/<sub>3 </sub>×  <sup>1</sup>/<sub>R</sub><sup>3</sup> When R = 2 T = <sup>2</sup>/<sub>3</sub> &times ½.<sub>2</sub><sup>2</sup> = <sup>1</sup>/<sub>12</sub>
+No explanation
+– 6 (x + 3) ≤ 4 (x – 2)  – 6x – 18 ≤ 4x – 18  – 18 + 8 ≤ 4x + 6x  – 10 ≤ 10x x ≥ – 1
+x² + 2x > 15 x² + 2x – 15 > 0 (x² + 5x) – (3x – 15) > 0 x(x + 5) – 3(x + 5) > 0 (x – 3)(x +5) > 0 x = 3 or – 5 then x < – 5 or x > 3 i.e. x > 3 or x < – 5
+3, 6, 9, . . . , 36 a = 3, d = 5, L = 36, n = 18 S<sub>n</sub> = <sup>n</sup>/<sub>2</sub> [2a + (n – 1)d] S<sub>18</sub>= <sup>18</sup>/<sub>2</sub> [2(3) + (18 – 1)3] = 9 (6 + (17×3)) =9(6 + 51) = 9(57) = 513
+T<sub>2</sub> = 4; T<sub>4</sub> = 16 T<sub>n</sub> = ar<sup>n – 1</sup> T<sub>2</sub> = ar<sup>2 – 1</sup> = 4; ar<sup>1</sup> = 4 T<sub>4</sub> = ar<sup>4 – 1</sup> = 16; ar³ = 16 ∴ T<sub>4</sub>/T<sub>2</sub> = ar<sup>3</sup>/ar = <sup>16</sup>/<sub>4</sub> r² = 4 r = √4 = 2 ∴T<sub>2</sub> = ar = 4 a2 = 4 a = <sup>4</sup>/<sub>2</sub> ∴ a = 2 Sn = a(r<sup>n</sup> – 1) ÷ r – 1 = 2 (2<sup>5</sup> – 1) ÷ 2 – 1 = 2(32 – 1) / 1 = 2(31) = 62
+x φ y = xy +x + y = 3( – <sup>2</sup>/<sub>3) </sub>+ 3 + ( – <sup>2</sup>/<sub>3)</sub> =  2+ 3 – <sup>2</sup>/<sub>3</sub> = <sup>1</sup>/<sub>3</sub>
+|2    3|   =   |4    1| |5  3x|        |3   2x| 6x – 15 = 8x – 3 6x – 8x = 15 – 3  – 2x = 12 x = – 6
+No Explanation
+No Explanation
+Interior angle = (n – 2) 180 But n = 12 = (12 – 2) 180 = 10 × 180 = 1,800 Let each interior angle = x ∴ x = (n – 2)180/n x = <sup>1,800</sup>/<sub>12</sub> =  150°
+Perimeter of a circle = perimeter of a square ∴ 24cm = 4L L = <sup>28</sup>/<sub>4</sub>= 7cm Area of a square = L² = 7² = 49cm²
+from Pythagoras theorem |OA|<sup>2</sup> = |AN|<sup>2</sup> + |ON|<sup>2</sup> 7² = |AN|<sup>2</sup> + (5)² 49 = |AN|<sup>2</sup> + 25 |AN|<sup>2</sup>  =  24 |AN| = √4×√6 = 2√6 |AN|<sup> = </sup>|NB| ∴ |AN| + |NB| = |AB|   2√6 + 2√6=|AB| |AB| = 4√6
+volume of cube = L³ 3³ = 27cm² Volume of rectangular tank = L × B × H = 3 × 4 × 5 = 60cm³ Volume of water tank can now hold = volume of rectangular tank – volume of cube (60 – 27)cm = 33cm²
+|XO| = |OY|
+P (x, y) Q (8, 6) Midpoint = (5, 8) (x +8)/2 = 5 ……………(i) (y +6)/2 = 8 ………………(ii) ∴ x + 8 = 10 x = 10 – 8 = 2 ∴ y + 6 = 16 y = 16 – 6 =10 ∴ P (2, 10)
+2y = 5x + 4 (4, 2) is given ∴ y = <sup>5x</sup>/<sub>2</sub> y = mx + c m<sub>1</sub> = <sup>5</sup>/<sub>2</sub> since they are perpendicular m<sub>1</sub>m<sub>2</sub> = – 1 m<sub>2</sub> =  <sup> – 1</sup>/<sub>m1</sub> m<sub>2</sub> = – 1 ÷ <sup>5</sup>/<sub>2</sub> = – (<sup>2</sup>/<sub>5</sub>) Then Y = mx + c    (4, 2) 2 =  <sup> – 2(4)</sup>/<sub>5  </sub> + c 2 = <sup> – 8</sup>/<sub>5 </sub> + c 2 + <sup>8</sup>/<sub>5</sub> = c ∴c = <sup>18</sup>/<sub>5</sub> 5y = – 2x + 18 Or 5y +2x – 18 = 0
+tan θ = <sup>3</sup>/<sub>5</sub> From Soh Cah Toa Sin θ = <sup>3</sup>/<sub>5</sub> Cos θ = <sup>4</sup>/<sub>5</sub> ∴ cos θ – sin θ = <sup>4</sup>/<sub>5 </sub> – <sup>3</sup>/<sub>5</sub> = <sup>1</sup>/<sub>5</sub>
+tan θ = <sup>100</sup>/<sub>100</sub> = 1 θ = tan<sup> – 1</sup> (1) = 45° the bearing of x from Z is N45°E or 135°
+(2x + 1) (3x + 1) <sup>dy</sup>/<sub>dx</sub><sup>  </sup>= u <sup>dv</sup>/<sub>dx</sub><sup>  </sup>+ v <sup>du</sup>/<sub>dx</sub> u = (2x +1); v = (3x +1) 2x + 1<sup> d(3x + 1)</sup>/<sub>dx</sub>  + 3x + 1 <sup>d(2x + 1)</sup>/<sub>dx</sub> = (2x+1) (3) + (3x +1) (2) = 6x + 3 + 6x + 2 = 12x + 5
+<sup>Sin θ </sup>/<sub>Cos θ</sub> (Cos θ <sup>d(Sin θ)</sup>/<sub>dθ</sub> – sin θ <sup>d(Cos θ)</sup>/<sub>dθ</sub>)/ Cos<sup>2</sup>θ =  Cos θ . Cos θ – Sin θ( – Sin θ) / Cos<sup>2</sup>θ =  (Cos<sup>2</sup>θ + Sin<sup>2</sup>θ )/ Cos<sup>2</sup>θ Recall that, sin² θ + cos² θ = 1 <sup>1</sup>/<sub>cos² θ</sub> = sec² θ
+y = x³ +x² – x + 1 d<sup>2</sup>y/dx<sup>2</sup> = 3x<sup>2</sup> + 2x – 1 At the maximum point d<sup>2</sup>y/dx<sup>2 </sup>= 0 3x² + 2x – 1 =0 (3x² + 3x) – (x – 1) = 0 3x(x + 1) – 1(x + 1) = 0 (3x – 1) (x + 1) = 0 ∴ x =  or – 1 At maximum point d<sup>2</sup>y/dx<sup>2 </sup>< 0 d<sup>2</sup>y/dx<sup>2 </sup>= 6x + 2 When x =<sup>1</sup>/<sub>3</sub>; <sup>dy</sup>/<sup>dx</sup> =6<sup>1</sup>/<sub>3</sub> + 2 ⇒ 2 + 2 = 4 d<sup>2</sup>y/dx<sup>2 </sup>> 0 which is the minimum point When x = – 1 d<sup>2</sup>y/dx<sup>2 </sup>= 6( – 1) + 2 = – 4  – 4 < 0 ∴ d<sup>2</sup>y/dx<sup>2</sup> < 0 The maximum point is – 1
+∫<sup>1</sup><sub>0</sub> (3 – 2x) dx = [3x – x<sup>2</sup>]<sup>1</sup><sub>0</sub> [[3(1) – ( – 1)<sup>2</sup>]] – [3(0) – (0)<sup>2</sup>]] = 3 – 1 – 0 – 0 = 2 – 0 =2
+∫ Cos 4x dx Let u = 4x <sup>dy</sup>/<sub>dx</sub> = 4 dx = <sup>dy</sup>/<sub>4</sub> ∫ Cos u. <sup>du</sup>/<sub>4  </sub>= ¼ ∫ Cos u du = ¼ sin u + k = ¼ sin 4x + k
+percentage of English students = 90°/360° × 100 = 25%
+SS 2 (i) = 45 SS 2 (ii) = 60 SS 2 (iii) = 30 SS 2 (iv) = 45 Total number of students = 180
+Let the number be a, a + 1, a + 2, a + 3 ∴ a + a + 1 + a + 2 + a + 3 = 34 4a + 6 = 34 4a = 34 – 6 4a = 28 a = <sup>28</sup>/<sub>4</sub> = 7 ∴ a = 7
+Median = <sup>Σfx</sup>/<sub>Σf</sub> Σfx = 0 + 4 + 6 + 24 + 8 + 25 = 67 Σf = 23 Median = Σfx/Σf = 67/23 = 2.913 ≈ 3 Range = 5 – 0 = (3, 5)
+Mode = L<sub>1</sub> + (D<sub>1</sub> ÷ D<sub>1</sub> + D<sub>2</sub>)C D<sub>1</sub> = frequency of modal class – frequency of the class before it ∴ D<sub>1</sub> = 5 – 2 = 3 D<sub>2</sub> = frequency of modal class – frequency of the class that offers it ∴ D<sub>2</sub> = 5 – 3 = 2 L<sub>1</sub> = lower class boundary of the modal class L<sub>1</sub>= 5.5 C is the class width = 8.5 – 5.5 = 3 Mode = L<sub>1</sub> + (D<sub>1</sub> ÷ D<sub>1</sub> + D<sub>2</sub>)C = 5.5 + (3 ÷ (2 + 3)) × 3 = 5.5 + <sup>3</sup>/<sub>5</sub> × 3 = 5.5 + <sup>9</sup>/<sub>5</sub> = 5.5 + 1.8 = 7.3 ≈ 7
+x̄ = Σfx/Σf = (8+14+20)/(2+2+2) = 42/7 = 6 S.D = √{Σf(x – x̄)/ Σf} √{(18+0+18)/6} = √<sup>36</sup>/<sub>6</sub>} = √6
+ELATION Since each letter has no repetition there in, hence each letter will follow the normal order of appearing once. Then 7! ways is the no of ways available for the word above. 7! Ways
+The first person will sit down and the remaining will join i.e. (n – 1)! = (5 – 1)! = 4! = 24ways
+prime numbers = [ 43, 47, 53, 59] N = [43, 44, 45, … 60] The universal set contains 18 numbers. The prime numbers between 43 and 60 are 4. Probability of picking a prime number = <sup>4</sup>/<sub>18</sub> = <sup>2</sup>/<sub>9</sub>
+N = n(P) + n(C) – n(P∩C) 60 = 30 – x + 40 – x + x 60 = 70 – x x = 10 n(P∩C) = 10 probability of offering both subjects = <sup>10</sup>/<sub>60</sub> = <sup>1</sup>/<sub>6</sub>

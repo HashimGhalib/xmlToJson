@@ -1,0 +1,50 @@
+<p>ng = Velocity in air(Va)/ Velocity in glass(Vg)<br /> 1.5 = Va/Vg = 3*10<sup>8</sup>/Vg<br /> therefore Vg = 2*10<sup>8</sup>m/s<br /> Also Vg=distance/time&nbsp; (thickness)<br /> therefore time = thickness/Vg<br /> =(0.9/1000)s/2*10<sup>8</sup><br />+ = 4.5*10-11m/s</p>
+<p>From f= 1/x(&radic;t/m)<br /> f &alpha; &radic;t<br /> f = k&radic;t<br /> therefore k = F<sub>1</sub>/&radic;T<sub>1</sub> = F<sub>2</sub>/&radic;T<sub>2</sub><br /> 200/&radic;400 = 500/&radic;T<sub>2</sub><br /> T<sub>2</sub> = (500 * 20/200)<sup>2</sup><br /> = 1600&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+A prism alone produce an impure spectrum, convex lens are used as addition
+no explanation.
+The kaleidoscope produce the pattern of the coloured glass in sin sector
+At that position, the image produce is real and magnified which can be further magnified by another lens at a suitable position
+Reverberation occurs as a result of several reflection of sound waves echo is just once
+Diffraction is a property of waves by which they maneuver banner
+<p>E = &lambda;f, f= c/ &lambda;<br /> E = hc/&lambda;<br /> therefore E&lambda; = hc<br /> &rarr; X = hc<br /> X = 6.63*10<sup>-34</sup> * 3*10<sup>8</sup><br /> X = 19.9*10<sup>-26</sup><br /> X = 19.9*10<sup>-25</sup></p>
+No Explanation
+Silicon doped with aluminum (Trivalent + impurity produced ) p-type
+<p>&frac12; mc<sup>2</sup> = hc/&lambda;<br /> mc/2 = h/&lambda;<br /> m = 2h/&lambda;c<br /> m = (2*6.63*10<sup>-34</sup>)/(6*10<sup>-7</sup> * 3*10<sup>8</sup>) (Kg)<br /> m = 1.1*10<sup>-35</sup>kg &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+no explanation.
+Semiconductor have 4 valence electrons which are shared during bonding
+The moving iron galvanometer measures the a.c and d.c
+Lenzs law explains the conversion of mechanical energy to electrical energy
+<p>Net e.m.f = value of one cell&nbsp; = 1.5v<br /> 1/reg = 1/25 + 1/2.5+ 1/2.5<br /> Reg = 2.5/3&nbsp; = 0.83&Omega;</p>
+<p>Vrms = &radic;V<sub>2</sub><sup>2</sup> + &radic;V<sub>1</sub><sup>2 </sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vrms = V/&radic;2<br /> V<sub>L</sub> = &radic;V<sub>2</sub><sup>2</sup> - &radic;V<sub>1</sub><sup>2 </sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 156v<br /> V<sub>L</sub> = &radic;156<sup>2</sup> + &radic;120<sup>2 </sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; p =IV<br /> V<sub>L</sub> = I * L&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I = p/v = 60/120</p> <p>I = V<sub>L</sub>/ X<sub>L</sub> or X<sub>L</sub> = V<sub>L</sub>/I</p> <p>X<sub>L</sub> = 100/0.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 200&Omega;</p>
+Using flimsys left home rule
+<p>E = E<sub>0</sub> sin wt<br /> = A sin wt<br /> Amplitude (A) = E<sub>0</sub><br /> At T/41 E = A = E<sub>0</sub></p>
+<p>Volume = Area * thickness<br /> =(118.8/10<sup>4</sup>)m2 * 10<sup>-6</sup>m<br /> = 1.188 * 10<sup>-8</sup>m<sup>3</sup><br /> = m = density * volume<br /> = 9* 103 *1.88*10<sup>-8</sup> kg<br /> =1.0692*10<sup>-4</sup> kg<br /> Using m = ZIT<br /> T = M/ZI<br /> = 1.0692*10<sup>-4</sup>)/(3.3*10<sup>7</sup>*10)<br /> t= 32.4s<br /> = 0.54Mm</p>
+<p>r=0.5mm&nbsp; =&nbsp; 0.5 * 10<sup>-3</sup><br /> A = &pi;r2 = &pi;(0.5*10<sup>-3</sup>)<sup>2</sup><br /> from R = pl/A<br /> p = RA/l = 0.1 * &pi;(0.5*10<sup>-3</sup>)<sup>2</sup><br /> p = 3.93 * 10-8&Omega;m</p>
+<p>F = Eq1&nbsp; =360*50*10<sup>-6</sup>N<br /> At the same point<br /> E = F/q2&nbsp; = 360*50*10<sup>-6</sup>/120*10<sup>-6</sup><br /> E = 150 NC<sup>-1</sup></p>
+<p>Using F = BIL<br /> F/&lambda; (force per unit length) = BI<br /> As they are a parallel<br /> F/ &lambda; (for &lambda;) = 3*10-5N</p>
+<p>XL = 2&pi;fl<br /> = 2&pi; (50/&pi;) * 0.1&nbsp; = 10&Omega;<br /> V<sup>2</sup> = V<sub>R</sub><sup>2</sup> + VL2<br /> V<sub>R</sub> = 752 &ndash; (1.5*10)2<br /> R = V<sub>R</sub>/I = 75/1.5 = 50&Omega;</p>
+<p>Power dissipated = V<sup>2</sup>/R = 800<sup>2</sup>/ 2000 l = 320 W<br /> Power input = 40kw<br /> Power loss = 4*10<sup>3</sup>W</p>
+<p>W = QV<br /> = (600 *10-6) * 3 *103<br /> = 1.8 J</p>
+<p>e<sub>1</sub> = l<sub>1</sub>.&alpha;<sub>1</sub>.&Delta;&theta;<sub>1</sub><br /> e<sub>2</sub>=I<sub>2</sub>.&alpha;<sub>2</sub>.&Delta;&theta;<sub>2</sub><br /> &Delta;&theta;<sub>1</sub> = &Delta;&theta;<sub>2</sub><br /> &alpha;<sub>1</sub>. &alpha;<sub>2</sub> = 3:4 &rarr; &alpha;<sub>1</sub>/ &alpha;<sub>2</sub> = 3/4<br /> e<sub>1</sub>:e<sub>2</sub> = 1:2 &rarr; e<sub>1</sub>/e<sub>2</sub> = &frac12;<br /> &there4;&nbsp; e<sub>1</sub>/e<sub>2 </sub>&nbsp;= l<sub>1</sub>.&alpha;<sub>1</sub>.&Delta;&theta;<sub>1 </sub>/ I<sub>2</sub>.&alpha;<sub>2</sub>.&Delta;&theta;<sub>2</sub><br /> &frac12; = 11/12 * &frac34;<br /> 11/12 = 2/3</p>
+no explanation.
+<p>K =f/e (Hookies&rsquo; law)<br /> f<sub>1</sub>/e<sub>1</sub> = f<sub>2</sub>/e<sub>2</sub><br /> 0.4*10/0.02 = 15/e<sub>2</sub><br /> e<sub>2</sub> =15*0.02/0.4*10 = 0.075m<br /> &rarr; I2&nbsp; I0 + e<sub>2</sub><br /> = 4 + 0.075<br /> = 4.075m</p>
+Melting point of a thermometric liquid does not affect its sensitivity and a large diameter will reduce the sensitivity
+The blade being a metal conducts the heat away quickly and becomes cold
+Charles law is a charge in volume with temperature at constant pressure also; m. d = p &Delta; v where p = pressure is constant
+<p>Upthrust&nbsp; = 250 &ndash; 200 =50n<br /> from achimede&rsquo;s principle;<br /> Volume displaced = volume of iron = V<br /> V = m/p<br /> V = (50/10)/1000<br /> = 5*10<sup>-3</sup>m<sup>3</sup></p>
+<p>Increase in pressure raises b. ____ but lowers m.p</p>
+<p>Yr = 6.3*10-6<br /> Yr = Ya + Y<br /> Ya is for liquid expanding in an expansible container<br /> &rarr;For a solid Ya<br /> Yr = Y&nbsp; = 6.3*10<sup>-6</sup></p>
+The kinetic molecular theory of matter (solid, liquid, gas)
+<p>P<sub>bottom</sub> = P<sub>atm</sub> (the the top) + pgh<br /> =(1.05*10<sup>5</sup>)+ (850*10*500)<br /> = 4.36 *10<sup>6</sup>Nm<sup>-2</sup>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+The narrow construction (Kink) on the stem
+<p>Heat supplied(Hs) = IVT<br /> = 3.5*200*2*600&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 8400 J<br /> Heat gained (Hg) = mc&Delta;&theta;<br /> =2*4200*00<br /> As Hs = Hg (Assuming to heat list)<br /> 8400 = 2*4200*&Delta;&theta;<br /> &Delta;&theta; = 10&deg;c</p>
+<p>W.D = F Cos &theta; * S<br /> = 2Cos 0 * 3<br /> 2 * &frac12; * 3<br /> = 3J</p>
+<p>Using this convention images<br /> &sum;fy = +3&radic;3 + 10 sin 30 &ndash; 6 sin 60 = 5<br /> &sum;fx = + 10cos 30 + 3 -6 c0s 60 = 5&radic;3<br /> |R| = &radic;&sum;fx<sup>2</sup> + &radic;&sum;fy<sup>2</sup><br /> = &radic;(5)<sup> 2</sup> + (5&radic;3)<sup> 2</sup><br /> =&radic;25+&radic;75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = &radic;100<br /> =10</p>
+<p>F = (Gm<sub>1</sub>.m<sub>2</sub>)/ d<sup>2</sup><br /> = 6.67*10<sup>-11</sup>*5*10 /(0.3)<sup>2</sup><br /> F= 3.71*10<sup>-8</sup>N</p>
+<p>F = MV<sup>2</sup>/r<br /> F = (1500*40<sup>2</sup>)/50<br /> F = 4.8 *10<sup>3</sup>N</p>
+<p>Moment = F*d&nbsp; =&nbsp; N * M<br /> = Nm</p>
+<p>n = <sup>ma</sup>/<sub>vr</sub> *100, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ma = L/e<br /> n = (1600/800)*100)/4<br /> n = 2/4 * 100<br /> = 50%</p>
+<p>A uniform beam has its weight ___ through its c.g at &frac12; of&nbsp; its length<br /> (200 * 100)&nbsp; = (w*10) + (400*30)<br /> 10W = 800<br /> w= 80N</p>
+<p>&alpha;&nbsp; = (&Delta; w)/t<br /> Angular Acceleration = Change in a angular velocity / Time<br /> &alpha; = W<sub>2</sub>- W<sub>1</sub>/ t<br /> &alpha; = 4&pi; &ndash; 0 / 5<br /> =0.8 &pi;rad 5<sup>2</sup></p>
+<p>V R = 1/ sin &theta;&nbsp; = 1/ sin 30<br /> M.A = L/E = 120/E<br /> n = (M.A/V.R )*100<br /> 60 = M.A/2 *100<br /> M.A = 100/E = 6/5<br /> E = 5*120/6<br /> E= 100N</p>
+Object in SHM have their highest (maximum) speed at their equilibrium position (center of motion)

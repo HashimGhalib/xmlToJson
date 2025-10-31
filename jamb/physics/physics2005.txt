@@ -1,0 +1,50 @@
+Torque (Moment) is a vector quantity (it can be clockwise or anticlockwise)
+<p>u = 30m/s,&nbsp; s = 50m,&nbsp; v= 0<br /> v<sup>2</sup> = u<sup>2</sup> + 2as<br /> O<sup>2</sup> = 30<sup>2</sup> + 2a(50)<br /> 0-900 = 100a<br /> a = -9ms<sup>-2</sup></p>
+<p>T = 2U sin &theta;/g<br /> T = (2(40)Sin 30)/ 10<br /> T = 4s</p>
+no explanation.
+<p>F = (GM<sub>1</sub>M<sub>2</sub>)/r<sup>2&nbsp; </sup>&rarr; F &alpha; 1/ r<sup>2</sup><br /> F1. r<sup>2 </sup>= F<sub>2</sub>. r<sup>2</sup> and r<sup>2 </sup>= r<sub>1</sub>/2<br /> 200 * r<sup>2 = </sup>F<sub>2</sub> * (r<sub>1</sub>/2)<sup>2 </sup><br /> F<sub>2</sub> = 4(200)<br /> =800N</p>
+<p>Q support weight 4N and 5N<br /> Q = 4 + 5 = 9N</p>
+<p>Using Lami&rsquo;s Thorem;<br /> 10/Sin 150&deg; = F/Sin 90&deg;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sin 90&deg; = 1,&nbsp;&nbsp; Sin 150&deg; = Sin 30<br /> F = <sup>10</sup>/<sub>0.5</sub>&nbsp;&nbsp; = 20N</p>
+<p>W.D = F Cos &theta; * S<br /> = 100 Cos 60 * 8<br /> = 100 * &frac12; * 8<br /> = 400 J&nbsp; &nbsp;</p>
+<p>&pi; = M.A/V.R&nbsp; * 100<br /> For an ideal or perfect machine<br /> &pi; = 100<br /> 100 = M.A/ V.R * 100<br /> M.A/V.R = 1<br /> M.A = V.R</p>
+<p>From Hooke&rsquo;s law &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; F=Ke<br /> K=F/e<br /> F1/li &ndash; lo&nbsp; = F2/l2 &ndash; lo<br /> 40/(0.36 -10) = 60/(0.45/10)<br /> lo = 3.6/20<br /> = 0.18m = 18cm&nbsp;&nbsp;</p>
+<p>P.g. L<sub>1</sub> = P<sub>2</sub>.g.h<sub>2</sub><br /> h<sub>1</sub> = 8cm<br /> P<sub>1</sub> = 103kgm<sup>-3</sup>, P<sub>2</sub> = 800kgm<sup>-3</sup><br /> 10<sup>3</sup>*8 = 800 * h<sub>2</sub><br /> h<sub>2</sub> = (1000*8)/ 800<br /> h<sub>2</sub> = 10cm</p>
+<p>At terminal velocity, net force acts on the object<br /> i.e w = u+v<br /> u= w-v<br /> u = 36(10) &ndash; 260<br /> =100n&nbsp; &nbsp;&nbsp;</p>
+<p>M<sub>w</sub> = P<sub>w</sub> * V<sub>w</sub> = 200 * 3 = 600kg<br /> M<sub>L</sub> = P<sub>L</sub> * V<sub>L</sub>&nbsp; = 150 * 7&nbsp; = 1050kg<br /> Total Mass = 1050 + 600 = 1650kg<br /> Total Volume = 3 + 7 = 10m<sup>3</sup><br /> P = m/v = 1650/10<br /> =165kg<sup>-3</sup></p>
+A good thermometer must possess all the qualities
+There will be an uneven expansion of inner and outer wall of the glass because glass is a poor conductor of heat
+<p>Q = mL<br /> L = Q/m<br /> =10<sup>6</sup>/2<br /> = 16 * 10<sup>5</sup>/2<br /> = 5*105 Jkg<sup>-1</sup></p>
+<p>When the molecules of a liquid becomes vapour molecules at a temperature that is not the boiling point of the liquid</p>
+<p>r.h = &theta;<sub>dry</sub> - &theta;<sub>wet</sub><br /> if &theta;<sub>dry</sub> - &theta;<sub>wet </sub>&nbsp;is high<br /> r.h = high</p>
+Diffusion is the tendency of a gas to mix with another by the movement of their molecule
+no explanation.
+<p>Vel(v) &alpha; &radic;T<sub>k</sub><br /> V = K&radic;T<sub>k</sub><br /> K = V<sub>1</sub>/&radic;T<sub>1 </sub>&nbsp;&nbsp;&nbsp;&nbsp;= V<sub>2</sub>/&radic;T<sub>2</sub> &nbsp;&nbsp;&nbsp;&nbsp; V<sub>2</sub> = 2v<sub>1</sub><br /> V<sub>1</sub><sup>2</sup>/T1&nbsp; = 4V<sub>1</sub><sup>2</sup>/T<sub>2</sub><br /> &rarr; T<sub>2</sub> = 4T<sub>1</sub></p>
+The bridge resonates with the frequency of the matching soldiers
+The more the intensity of light striking an object, the more the sharpness of its shadow.
+<p>v = 3u<br /> v = 24cm<br /> u=<sup>v</sup>/<sub>3</sub>&nbsp; = <sup>24</sup>/<sub>3</sub> = 8cm.<br /> <sup>1</sup>/<sub>u</sub> + <sup>1</sup>/<sub>v</sub> = <sup>1</sup>/<sub>f</sub><br /> f = uv/ u+ v = (8)(24)/8+24<br /> f = 6cm</p>
+<p>From the graph, at Minimum deviation<br /> I = 25&deg;</p>
+<p>f=1/p&nbsp;&nbsp;&nbsp;&nbsp; p = power (diopters)<br /> f = &frac14; = 0.25m</p>
+Electronics communication make use of RF
+<p>From F = q<sub>1</sub>q<sub>2</sub>/4&pi;e<sub>&deg;</sub> d<sup>2</sup><br /> F&alpha;1/d<sup>2</sup> = F = k/d2<br /> F<sub>1</sub> = K/d<sub>1</sub><sup>2</sup> * d<sub>1</sub><sup>2</sup>/K&nbsp; = d<sub>1</sub><sup>2</sup>/(4d<sub>1</sub>)<sup> 2</sup><br /> d2 = 4d1<br /> F<sub>2</sub>/F<sub>1</sub> = K/d<sub>2</sub><sup>2</sup> * d<sub>1</sub><sup>2</sup>/K&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = d<sub>1</sub><sup>2</sup>/(4d<sub>1</sub>)<sup> 2</sup><br /> F<sub>2</sub>/F<sub>1</sub> = 1/16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; or&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; F<sub>2</sub> = 1/16</p>
+<p>E = F/q&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 0.4/10<sup>-10</sup><br /> = 4*10<sup>-1</sup>*10<sup>10</sup><br /> = 4*109 NC<sup>-1</sup></p>
+<p>1/leq = &frac12; + 1/3 + 1/6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = 1&micro;f&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /> therefore leq = 1&micro;f<br /> Q = VC = 12*1*10<sup>-6</sup> C<br /> V<sub>6&micro;f</sub>&nbsp; = Q/C&nbsp;&nbsp; =&nbsp; (12*1*10<sup>-6</sup>/6*10<sup>-6</sup> )V<br /> = 2V</p>
+<p>Capacity = 45AH&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /> Capacity Current * time<br /> time = capacity/current<br /> = 45AH/2.5A<br /> =18 hrs</p>
+no explanation.
+<p>P =&nbsp; IV&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I = P/V<br /> = 2000/250&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /> &rarr; The device marks on SA the fuse which is to protect the device must have o higher current rating e.g 9A</p>
+Since the moving charge are deflected in opposite directions, they are unlike charges
+A magnet is always a north-pole and a south-pole (dipole)
+<p>F = qvBsin &theta;<br /> Sin &theta; = F/qvB<br /> = 8 * 10<sup>-14</sup> / (1.6*10<sup>-19</sup> * 1*10<sup>6</sup>*1)<br /> Sin &theta; =0.5<br /> &there4; &theta; =30&deg;</p>
+<p>Ep/Es = Np/ Ns<br /> 240/12 = 4000/Ns<br /> Ns = (12 * 4000) / 240<br /> = 200 turns</p>
+<p>inductors are combined as resistors (in the absence of mutual inductance)<br /> L<sub>total</sub> = L<sub>1</sub> + L<sub>2</sub>&nbsp; = 3H&nbsp; +&nbsp; 6H<br /> = 9H &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>The phase angle of purely inductive or capacitive a.c circuit is 90&deg; i.e &lambda; /4</p>
+Discharge tube experiments helps to discover cathode rays which are known to be negatively charged particles/ electrons
+no explanation.
+<p>E = (&Delta;m)C<sup>2</sup><br /> = 0.5 * 9 X 10<sup>16</sup><br /> = 0.5 * 9 * 10<sup>16 </sup>J</p>
+The stopping potential is independence of the frequency of the incident light. The frequency only determines the maximum kinetic energy of the emitted electrons
+Image 5 * 50 days = 250 Days
+Cathode rays cause glass and other materials to fluoresce
+Metals are good conductors of heat and electricity
+n-type semiconductor are obtained by doing with a pentavalent ()element as impurity
+Pure / intrinsic semiconductors have negligible conductivity at room temperature impurities drastically increases their conductivity
+For any reversed biased junction diode, current flow is one mainly to Minority carriers In forward biased junction diode, current flows due to Majority carriers
+no explanation.
